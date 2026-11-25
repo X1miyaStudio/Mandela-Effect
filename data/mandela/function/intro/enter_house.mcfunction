@@ -1,7 +1,7 @@
-scoreboard players set #game intro_active 0
+scoreboard players set #intro_active mandela_state 0
 function mandela:admin/gamerules
 gamemode spectator @a[team=!X1miyaStudio]
-scoreboard players set #game cam_lock 1
+scoreboard players set #cam_lock mandela_state 1
 
 clone -16 133 -208 -39 141 -197 -110 124 -189
 

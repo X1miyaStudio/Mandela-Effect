@@ -1,7 +1,7 @@
-scoreboard players set #game phase 1
-scoreboard players set #game timer_sec 30
-scoreboard players set #game timer_ticks 0
-scoreboard players set #game level5_spooky 0
+scoreboard players set #phase mandela_state 1
+scoreboard players set #timer_sec mandela_state 30
+scoreboard players set #timer_ticks mandela_state 0
+scoreboard players set #level5_spooky mandela_state 0
 xp set @a 30 levels
 title @a subtitle {"text":"У тебя 30 секунд","color":"dark_purple"}
 title @a title {"text":"Запомни","bold":true,"color":"light_purple"}
