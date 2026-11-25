@@ -1,6 +1,14 @@
 {
   "pack": {
-    "pack_format": 15,
-    "description": "§5Эффект Манделы §6(Datapack Migration)\n§aBy X1miyaStudio"
+    "pack_format": 94,
+    "min_format": [
+      94,
+      1
+    ],
+    "max_format": [
+      94,
+      1
+    ],
+    "description": "§5Эффект Манделы §6V2.0 (1.21.11)\n§aBy X1miyaStudio"
   }
 }

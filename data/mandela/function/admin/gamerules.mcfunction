@@ -1,0 +1,13 @@
+gamerule random_tick_speed 0
+gamerule show_advancement_messages false
+gamerule command_block_output false
+gamerule advance_time false
+gamerule mob_drops false
+gamerule fire_spread_radius_around_player 0
+gamerule spawn_patrols false
+gamerule spawn_wandering_traders false
+gamerule keep_inventory true
+gamerule log_admin_commands false
+gamerule reduced_debug_info false
+gamerule send_command_feedback false
+gamerule mob_griefing false

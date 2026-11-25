@@ -1,5 +1,0 @@
-tp @a[team=!X1miyaStudio] 70 109 -207 0 0
-title @a title {"text":"Что изменилось?","color":"light_purple"}
-title @a subtitle {"text":"У тебя 15 секунд","color":"dark_purple"}
-tellraw @a ["",{"text":"[Появился мамонт] [Появился моб] [Пропало дерево] [Изменились стойки для брони] [Изменился ландшафт] [Появилась структура]","color":"dark_purple","clickEvent":{"action":"run_command","value":"/trigger mandela_ui set 11"}},{"text":" ","color":"dark_purple"},{"text":"[Изменилась структура] [Изменилось стекло]","color":"dark_purple","clickEvent":{"action":"run_command","value":"/trigger mandela_ui set 10"}},{"text":" ","color":"dark_purple"},{"text":"[Заскамили мамонта] [Изменилась дверь] [Сломалась 4 стена] [Появилась стойка для брони] [Изменилась листва] [Появился рп] [Что-то взорвалось] [пропала структура] [Появилась ёлка] [Наступил новый год] [Кодер карты застрелился от скуки пока делал эту карту] [Что то изменилось зади] [Появился аквариум] [Появился новогодний вайб]","color":"dark_purple","clickEvent":{"action":"run_command","value":"/trigger mandela_ui set 11"}}]
-execute at @a run playsound minecraft:block.note_block.pling master @a ~ ~ ~ 10
