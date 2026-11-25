@@ -1,0 +1,13 @@
+gamerule randomTickSpeed 0
+gamerule announceAdvancements false
+gamerule commandBlockOutput false
+gamerule doDaylightCycle false
+gamerule doMobLoot false
+gamerule doFireTick false
+gamerule doPatrolSpawning false
+gamerule doTraderSpawning false
+gamerule keepInventory true
+gamerule logAdminCommands false
+gamerule reducedDebugInfo false
+gamerule sendCommandFeedback false
+gamerule mobGriefing false

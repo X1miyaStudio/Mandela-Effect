@@ -1,0 +1,1 @@
+tellraw @a ["",{"text":"<???> какого типа изменения? \n"},{"text":"[моб]","clickEvent":{"action":"run_command","value":"/trigger mandela_ui set 2"}},{"text":" "},{"text":"[блок]","clickEvent":{"action":"run_command","value":"/trigger mandela_ui set 2"}},{"text":" "},{"text":"[партиклы]","clickEvent":{"action":"run_command","value":"/trigger mandela_ui set 3"}}]

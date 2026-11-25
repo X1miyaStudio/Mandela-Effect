@@ -1,0 +1,20 @@
+scoreboard players set #game initialized 1
+scoreboard players set #game intro_active 1
+scoreboard players set #game house_cd 0
+scoreboard players set #game tutorial_done 0
+scoreboard players set #game wall_open 0
+scoreboard players set #game active_level 0
+scoreboard players set #game phase 0
+scoreboard players set #game timer_ticks 0
+scoreboard players set #game timer_sec 0
+scoreboard players set #game level_unlocked 1
+scoreboard players set #game level1_done 0
+scoreboard players set #game level2_done 0
+scoreboard players set #game level3_done 0
+scoreboard players set #game level4_done 0
+scoreboard players set #game level5_done 0
+scoreboard players set #game cam_lock 0
+scoreboard players set #game btn_cd 0
+scoreboard players set #game level5_spooky 0
+scoreboard players set @a levels_completed 0
+function mandela:admin/gamerules

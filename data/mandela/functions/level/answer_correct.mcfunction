@@ -1,0 +1,14 @@
+execute unless score #game phase mandela_state matches 2 run return 0
+scoreboard players set #game phase 0
+title @a title {"text":"Правильно!","color":"dark_green"}
+kill @e[type=item]
+xp set @a 0 levels
+function mandela:ui/clear_chat
+
+execute if score #game active_level mandela_state matches 99 run function mandela:tutorial/finish
+execute if score #game active_level mandela_state matches 1 run function mandela:level/finish_1_win
+execute if score #game active_level mandela_state matches 2 run function mandela:level/finish_2_win
+execute if score #game active_level mandela_state matches 3 run function mandela:level/finish_3_win
+execute if score #game active_level mandela_state matches 4 run function mandela:level/finish_4_win
+execute if score #game active_level mandela_state matches 5 run function mandela:level/finish_5_win
+scoreboard players set #game active_level 0
