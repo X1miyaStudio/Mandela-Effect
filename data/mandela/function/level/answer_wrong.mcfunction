@@ -1,6 +1,10 @@
 execute unless score #phase mandela_state matches 2 run return 0
 scoreboard players set #phase mandela_state 0
-title @a title {"text":"Неправильно!","color":"dark_red"}
+title @a times 5 40 10
+title @a title ["",{"text":"✖ ","color":"#F87171"},{"text":"НЕПРАВИЛЬНО!","color":"#F87171","bold":true},{"text":" ✖","color":"#F87171"}]
+title @a subtitle {"text":"Попробуй быть внимательнее на следующем уровне","color":"#FCA5A5"}
+title @a actionbar ""
+execute at @a run playsound minecraft:block.note_block.bass master @a ~ ~ ~ 1 0.6
 kill @e[type=minecraft:item]
 xp set @a 0 levels
 function mandela:ui/clear_chat

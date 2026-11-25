@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass",
+      "count": 1
+    },
+    "title": {
+      "text": "Орлиный глаз",
+      "color": "#4ADE80",
+      "bold": true
+    },
+    "description": {
+      "text": "Правильно определите изменение на уровне",
+      "color": "#A1A1AA"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:tutorial_done"
+}

@@ -1,5 +1,5 @@
 execute if score @s mandela_ui matches 1 run function mandela:tutorial/start
-execute if score @s mandela_ui matches 2 run title @a title {"text":"не обнаружили 440 :("}
+execute if score @s mandela_ui matches 2 run title @a title ["",{"text":"✖ ","color":"#F87171"},{"text":"НЕ ОБНАРУЖИЛИ 440 :(","color":"#F87171","bold":true}]
 execute if score @s mandela_ui matches 3 run function mandela:tutorial/act2_start
 execute if score @s mandela_ui matches 4 run function mandela:tutorial/finish
 execute if score @s mandela_ui matches 5 run function mandela:tutorial/practice_start

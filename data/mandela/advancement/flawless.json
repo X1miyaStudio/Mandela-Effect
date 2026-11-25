@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying",
+      "count": 1
+    },
+    "title": {
+      "text": "Абсолютная память",
+      "color": "#00FF88",
+      "bold": true
+    },
+    "description": {
+      "text": "Пройдите все 5 уровней без единой ошибки (5/5)",
+      "color": "#A1A1AA"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:completed"
+}

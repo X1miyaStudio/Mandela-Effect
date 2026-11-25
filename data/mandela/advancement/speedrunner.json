@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:sugar",
+      "count": 1
+    },
+    "title": {
+      "text": "Фотографическая память",
+      "color": "#38BDF8",
+      "bold": true
+    },
+    "description": {
+      "text": "Ускорьте таймер запоминания до 5 секунд",
+      "color": "#A1A1AA"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:tutorial_done"
+}

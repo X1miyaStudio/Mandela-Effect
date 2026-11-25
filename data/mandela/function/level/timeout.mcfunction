@@ -1,6 +1,10 @@
 scoreboard players set #phase mandela_state 0
-title @a title {"text":"Ты проиграл!","color":"dark_red"}
+title @a times 5 40 10
+title @a title ["",{"text":"⚠ ","color":"#F87171"},{"text":"ВРЕМЯ ВЫШЛО!","color":"#F87171","bold":true},{"text":" ⚠","color":"#F87171"}]
+title @a subtitle {"text":"Ты не успел выбрать ответ","color":"#FCA5A5"}
+title @a actionbar ""
 effect give @a minecraft:blindness 5 255 true
+execute at @a run playsound minecraft:block.note_block.bass master @a ~ ~ ~ 1 0.5
 kill @e[type=minecraft:item]
 xp set @a 0 levels
 function mandela:ui/clear_chat

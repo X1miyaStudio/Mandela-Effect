@@ -1,4 +1,3 @@
-# Forceload all 9 legacy command block cluster chunks, remove CBs, then unload
 forceload add -151 -185 -92 -163
 forceload add -130 -251 -93 -214
 forceload add -55 -220 -21 -199

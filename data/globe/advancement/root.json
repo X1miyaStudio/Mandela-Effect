@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:written_book",
+      "count": 1
+    },
+    "title": {
+      "text": "Авторы карты",
+      "color": "#FFD700",
+      "bold": true
+    },
+    "description": {
+      "text": "Эффект Манделы · V2.0 (1.21.11)",
+      "color": "#A1A1AA"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:block/deepslate_tiles"
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

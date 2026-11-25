@@ -1,6 +1,10 @@
 execute unless score #phase mandela_state matches 2 run return 0
 scoreboard players set #phase mandela_state 0
-title @a title {"text":"Правильно!","color":"dark_green"}
+title @a times 5 40 10
+title @a title ["",{"text":"✓ ","color":"#00FF88"},{"text":"ПРАВИЛЬНО!","color":"#00FF88","bold":true},{"text":" ✓","color":"#00FF88"}]
+title @a subtitle {"text":"Отличная внимательность!","color":"#4ADE80"}
+title @a actionbar ""
+execute at @a run playsound minecraft:entity.experience_orb.pickup master @a ~ ~ ~ 1 1.25
 kill @e[type=minecraft:item]
 xp set @a 0 levels
 function mandela:ui/clear_chat

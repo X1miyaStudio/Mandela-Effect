@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_eye",
+      "count": 1
+    },
+    "title": {
+      "text": "Эффект Манделы",
+      "color": "#C084FC",
+      "bold": true
+    },
+    "description": {
+      "text": "V2.0 (1.21.11) · Проверь свою память!",
+      "color": "#A1A1AA"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:block/polished_blackstone_bricks"
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

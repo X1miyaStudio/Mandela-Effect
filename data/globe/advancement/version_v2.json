@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard",
+      "count": 1
+    },
+    "title": {
+      "text": "Версия V2.0 · 1.21.11",
+      "color": "#C084FC",
+      "bold": true
+    },
+    "description": {
+      "text": "Полная миграция 504 КБ в датапак и ремастер UI/HUD",
+      "color": "#A1A1AA"
+    },
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "parent": "globe:x1miyastudio"
+}

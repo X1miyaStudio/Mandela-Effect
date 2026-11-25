@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald",
+      "count": 1
+    },
+    "title": {
+      "text": "Часть сообщества",
+      "color": "#00FF88",
+      "bold": true
+    },
+    "description": {
+      "text": "Откройте соцсети или проекты X1miyaStudio",
+      "color": "#A1A1AA"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:entered_house"
+}

@@ -1,24 +1,39 @@
 <div align="center">
 
-# Эффект Манделы (Mandela Effect) — 1.21.11
+<p align="center">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/Language-English-0D1117?style=flat-square&logo=googletranslate&logoColor=white" alt="English -> README.md" />
+  </a>
+  <img src="https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-00FF88?style=flat-square" alt="Русский" />
+</p>
+
+# Эффект Манделы (Mandela Effect) — V2.0
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-00FF88?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![Pack Format](https://img.shields.io/badge/Pack_Format-94.1-purple?style=for-the-badge)](pack.mcmeta)
 [![Studio](https://img.shields.io/badge/Studio-X1miyaStudio-064E3B?style=for-the-badge)](https://t.me/X1miyaStudio)
+[![License](https://img.shields.io/badge/License-Custom_ARR-blue?style=for-the-badge)](LICENSE)
+
+<p align="center">
+  <b>Ремастер карты «Эффект Манделы» (V2.0) под Minecraft Java 1.21.11 по стандарту X1miyaStudio.</b><br/>
+  504 командных блока перенесены в 102 чистые функции, фирменный HEX-UI, живой HUD, статистика, рейтинг и 17 достижений.
+</p>
 
 </div>
 
 ---
 
-Датапак карты **«Эффект Манделы»** от **X1miyaStudio**, полностью перенесённый с **504 командных блоков** на чистую архитектуру датапака и портированный на **Minecraft Java 1.21.11**.
+### Что нового в V2.0 (стандарт X1miyaStudio)
 
-## Что перенесено и обновлено под 1.21.11
-- **Формат 1.21.11:** `pack_format: 94` (`min_format`/`max_format: [94, 1]`), структура `function/` и `tags/function/`.
-- **Новый синтаксис компонентов (1.21.5–1.21.11):** все `tellraw`, `title` и таблички переведены на `click_event` (`command`/`url`), `hover_event` (`value`) и нативный SNBT для `front_text.messages`.
-- **Новые `gamerule` 1.21.11:** все 13 игровых правил переведены на реестровые `snake_case`-имена (`advance_time`, `show_advancement_messages`, `fire_spread_radius_around_player 0`, `mob_drops`, `keep_inventory`, и т.д.).
-- **Интегрированная камера (`cam`):** устаревший датапак `cam` встроен и портирован под 1.21.11.
-- **Полное сохранение логики игры:** спавн и вход в дом, экран загрузки, лобби и кнопки, обучение с `van7620` и `X1miya`, 5 уровней с таймерами/ускорением и скримером на 5-м уровне, финал, титры и пасхалка с TNT.
+- **Полный перенос 504 КБ в датапак (102 функции):** без редстоун-цепочек и хрупких задержек; встроенный и портированный модуль камеры (`cam`).
+- **Фирменный дизайн чата (`1.21.5–1.21.11`):** HEX-палитра Dark Tech + Luxury Gold, рамки `┏━━ ✦ ... ✦ ━━┓`, журнальные реплики `┃ [✦ ИМЯ]`, индивидуальные кликабельные кнопки ответов с `click_event`/`hover_event` и тактильным звуком.
+- **Живой HUD:** боссбар прогресса (`mandela:progress`) и динамический `actionbar` с уровнем, фазой, таймером и числом верных ответов.
+- **Статистика и рейтинг:** `/trigger stats` (уровни, ошибки, лучшая серия, время забега `М:СС`) и `/trigger rate` (оценка карты 1★–5★).
+- **17 достижений в 2 вкладках:** 13 игровых достижений (`mandela`) + 4 студийных узла во вкладке `globe`.
+- **1-клик подготовка релиза:** `/function mandela:prepare_release` (очистка старых КБ, сброс мира и прогресса).
 
-## Команды администратора
-- `/function mandela:admin/cleanup_cbs` — автоматически подгружает чанки, удаляет все 504 старых командных блока из мира и выгружает чанки.
-- `/function mandela:reset` — полный сброс прогресса и возврат на спавн.
+### Установка
+
+1. Поместите папку датапака в `saves/<Мир>/datapacks/mandela`.
+2. Запустите **Minecraft Java 1.21.11** и выполните `/reload`.
+3. Для первого запуска или подготовки релиза выполните `/function mandela:prepare_release`.

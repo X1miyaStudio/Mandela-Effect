@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star",
+      "count": 1
+    },
+    "title": {
+      "text": "Хранитель памяти",
+      "color": "#FFD700",
+      "bold": true
+    },
+    "description": {
+      "text": "Пройдите все 5 уровней карты «Эффект Манделы»",
+      "color": "#A1A1AA"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:first_win"
+}

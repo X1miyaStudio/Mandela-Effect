@@ -1,5 +1,5 @@
 gamerule random_tick_speed 0
-gamerule show_advancement_messages false
+gamerule show_advancement_messages true
 gamerule command_block_output false
 gamerule advance_time false
 gamerule mob_drops false

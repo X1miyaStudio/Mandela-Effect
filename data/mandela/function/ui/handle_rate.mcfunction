@@ -1,0 +1,8 @@
+execute if score @s rate matches 1 run tellraw @a ["",{"text":"┃ ","color":"#F87171","bold":true},{"text":"[★ ОЦЕНКА] ","color":"#FFD700","bold":true},{"text":"Спасибо за честный отзыв (","color":"#E4E4E7"},{"text":"1★","color":"#F87171","bold":true},{"text":")! Мы станем ещё лучше.","color":"#E4E4E7"}]
+execute if score @s rate matches 2 run tellraw @a ["",{"text":"┃ ","color":"#FB923C","bold":true},{"text":"[★ ОЦЕНКА] ","color":"#FFD700","bold":true},{"text":"Спасибо за отзыв (","color":"#E4E4E7"},{"text":"2★","color":"#FB923C","bold":true},{"text":")! Учтём в обновлениях.","color":"#E4E4E7"}]
+execute if score @s rate matches 3 run tellraw @a ["",{"text":"┃ ","color":"#FDE047","bold":true},{"text":"[★ ОЦЕНКА] ","color":"#FFD700","bold":true},{"text":"Спасибо за оценку (","color":"#E4E4E7"},{"text":"3★","color":"#FDE047","bold":true},{"text":")!","color":"#E4E4E7"}]
+execute if score @s rate matches 4 run tellraw @a ["",{"text":"┃ ","color":"#4ADE80","bold":true},{"text":"[★ ОЦЕНКА] ","color":"#FFD700","bold":true},{"text":"Отличная оценка (","color":"#E4E4E7"},{"text":"4★","color":"#4ADE80","bold":true},{"text":")! Спасибо за игру!","color":"#E4E4E7"}]
+execute if score @s rate matches 5.. run tellraw @a ["",{"text":"┃ ","color":"#38BDF8","bold":true},{"text":"[★ ОЦЕНКА] ","color":"#FFD700","bold":true},{"text":"Огромное спасибо за ","color":"#E4E4E7"},{"text":"5★","color":"#38BDF8","bold":true},{"text":"! Ждём на других картах ","color":"#E4E4E7"},{"text":"X1miyaStudio","color":"#00FF88","bold":true},{"text":"!","color":"#E4E4E7"}]
+advancement grant @s only mandela:critic
+execute at @s run playsound minecraft:entity.experience_orb.pickup master @s ~ ~ ~ 1 1.2
+scoreboard players set @s rate 0

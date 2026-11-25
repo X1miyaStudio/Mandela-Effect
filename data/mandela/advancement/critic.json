@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_ingot",
+      "count": 1
+    },
+    "title": {
+      "text": "Критик",
+      "color": "#FFD700",
+      "bold": true
+    },
+    "description": {
+      "text": "Оцените карту через /trigger rate или финальное меню",
+      "color": "#A1A1AA"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:completed"
+}
