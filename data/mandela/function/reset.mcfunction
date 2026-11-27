@@ -5,15 +5,6 @@ schedule clear mandela:intro/finish
 schedule clear mandela:tutorial/step_2
 schedule clear mandela:tutorial/step_3
 schedule clear mandela:tutorial/step_4
-schedule clear mandela:tutorial/step_5
-schedule clear mandela:tutorial/act2_2
-schedule clear mandela:tutorial/act2_3
-schedule clear mandela:tutorial/act2_4
-schedule clear mandela:tutorial/act2_5
-schedule clear mandela:tutorial/act2_6
-schedule clear mandela:tutorial/act2_7
-schedule clear mandela:tutorial/act2_8
-schedule clear mandela:tutorial/act2_9
 schedule clear mandela:lobby/wall_step_2
 schedule clear mandela:lobby/wall_step_3
 schedule clear mandela:lobby/wall_step_4

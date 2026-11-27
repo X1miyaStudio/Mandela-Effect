@@ -10,10 +10,9 @@ execute as @a[scores={mandela_ui=1..}] run function mandela:ui/handle_trigger
 execute as @a[scores={stats=1..}] run function mandela:ui/show_stats
 execute as @a[scores={rate=1..}] run function mandela:ui/handle_rate
 
-# Intro & Camera locks
+# Intro & Camera lock (loading screen)
 execute if score #intro_active mandela_state matches 1 run function mandela:intro/tick
 execute if score #cam_lock mandela_state matches 1 run tp @a[team=!X1miyaStudio] -33 122 -158 -15 1.5
-execute if score #cam_lock mandela_state matches 2 run tp @a[team=!X1miyaStudio] -58 134 -117 25 30
 
 # Active level countdown & live actionbar HUD
 execute if score #phase mandela_state matches 1..2 run function mandela:level/timer_tick
