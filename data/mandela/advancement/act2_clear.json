@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond",
+      "count": 1
+    },
+    "title": {
+      "text": "Акт II пройден",
+      "color": "#38BDF8",
+      "bold": true
+    },
+    "description": {
+      "text": "Пройдите все 4 комнаты второго акта",
+      "color": "#A1A1AA"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:act1_clear"
+}

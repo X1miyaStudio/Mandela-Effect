@@ -23,5 +23,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "mandela:entered_house"
+  "parent": "mandela:entered_lobby"
 }

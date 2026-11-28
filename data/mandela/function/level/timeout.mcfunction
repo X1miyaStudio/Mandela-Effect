@@ -1,18 +1,3 @@
-scoreboard players set #phase mandela_state 0
-title @a times 5 40 10
-title @a title ["",{"text":"⚠ ","color":"#F87171"},{"text":"ВРЕМЯ ВЫШЛО!","color":"#F87171","bold":true},{"text":" ⚠","color":"#F87171"}]
-title @a subtitle {"text":"Ты не успел выбрать ответ","color":"#FCA5A5"}
-title @a actionbar ""
-effect give @a minecraft:blindness 5 255 true
-execute at @a run playsound minecraft:block.note_block.bass master @a ~ ~ ~ 1 0.5
-kill @e[type=minecraft:item]
-xp set @a 0 levels
-function mandela:ui/clear_chat
-
-execute if score #active_level mandela_state matches 99 run function mandela:tutorial/finish
-execute if score #active_level mandela_state matches 1 run function mandela:level/finish_1_lose
-execute if score #active_level mandela_state matches 2 run function mandela:level/finish_2_lose
-execute if score #active_level mandela_state matches 3 run function mandela:level/finish_3_lose
-execute if score #active_level mandela_state matches 4 run function mandela:level/finish_4_lose
-execute if score #active_level mandela_state matches 5 run function mandela:level/finish_5_lose
-scoreboard players set #active_level mandela_state 0
+execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#F87171","bold":true},{"text":"[⏱ ВРЕМЯ ВЫШЛО] ","color":"#F87171","bold":true},{"text":"Вы не успели указать аномалию!","color":"#FCA5A5"}]
+execute if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#F87171","bold":true},{"text":"[⏱ TIME'S UP] ","color":"#F87171","bold":true},{"text":"You ran out of time!","color":"#FCA5A5"}]
+function mandela:level/answer_wrong

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword",
+      "count": 1
+    },
+    "title": {
+      "text": "Стальные нервы",
+      "color": "#F87171",
+      "bold": true
+    },
+    "description": {
+      "text": "Пройдите все 12 комнат в режиме Хардкор",
+      "color": "#A1A1AA"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:completed"
+}

@@ -1,2 +1,6 @@
-tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[⚠ ???] ","color":"#C084FC","bold":true},{"text":"Behind you!","color":"#F87171","bold":true}]
-schedule function mandela:level/spooky_3 25t
+execute unless score #phase mandela_state matches 2 run return 0
+execute unless score #active_level mandela_state matches 12 run return 0
+execute at @a run playsound minecraft:entity.warden.heartbeat master @a ~ ~ ~ 0.8 0.85
+execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[⚠ ???] ","color":"#C084FC","bold":true},{"text":"...ты уверен, что запомнил всё правильно?..","color":"#A1A1AA","italic":true}]
+execute if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[⚠ ???] ","color":"#C084FC","bold":true},{"text":"...are you sure you remembered it right?..","color":"#A1A1AA","italic":true}]
+schedule function mandela:level/spooky_3 60t replace

@@ -1,2 +1,0 @@
-tellraw @a ["",{"text":"┃ ","color":"#FFAA00","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Вы ещё не прошли обучение! Сначала познакомьтесь с механикой карты: ","color":"#E4E4E7"},{"text":"[ ▸ Пройти обучение ]","color":"#00FF88","bold":true,"click_event":{"action":"run_command","command":"/trigger mandela_ui set 1"},"hover_event":{"action":"show_text","value":{"text":"Запустить вводное обучение","color":"#A1A1AA"}}}]
-execute at @a run playsound minecraft:block.note_block.pling master @a ~ ~ ~ 1 1.15

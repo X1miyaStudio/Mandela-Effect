@@ -1,5 +1,3 @@
-title @a times 5 50 10
-title @a title ["",{"text":"✦ ","color":"#FFD700"},{"text":"НАД КАРТОЙ ТРУДИЛИСЬ","color":"#00FF88","bold":true},{"text":" ✦","color":"#FFD700"}]
-title @a subtitle {"text":"X1miya · lor_odik · Galax007pro · CAlllTAN","color":"#E4E4E7"}
-execute at @a run playsound minecraft:block.note_block.pling master @a ~ ~ ~ 1 1.2
-schedule function mandela:finale/step_5 60t
+execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 0.9 1.1
+tellraw @a ["",{"text":"\n┏━━━━━━━ ","color":"#3F3F46"},{"text":"✦ АВТОРЫ / CREDITS ✦","color":"#C084FC","bold":true},{"text":" ━━━━━━━┓\n","color":"#3F3F46"},{"text":"┃\n","color":"#3F3F46"},{"text":"┃ ","color":"#3F3F46"},{"text":"X1miyaStudio","color":"#00FF88","bold":true},{"text":" · Эффект Манделы V2.0\n","color":"#E4E4E7"},{"text":"┃ ","color":"#3F3F46"},{"text":"X1miya · lor_odik · Galax007pro · CAlllTAN\n","color":"#FFD700","bold":true},{"text":"┃\n","color":"#3F3F46"},{"text":"┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛","color":"#3F3F46"}]
+schedule function mandela:finale/step_5 50t replace

@@ -1,12 +1,13 @@
-scoreboard players set #btn_cd mandela_state 25
-team leave @a
-effect give @a[team=!X1miyaStudio] minecraft:blindness 2 255 true
-tp @a -67 109 -122 0 0
-gamemode adventure @a[team=!X1miyaStudio]
-tellraw @a ["",{"text":"┃ ","color":"#FDE047","bold":true},{"text":"✦ X1miya присоединился к игре","color":"#FDE047"}]
-tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ X1miya] ","color":"#00FF88","bold":true},{"text":"Приветствую тебя на карте «","color":"#F4F4F5"},{"text":"Эффект М","color":"#FFD700","bold":true},{"text":"а","color":"#FFD700","bold":true,"obfuscated":true},{"text":"нделы","color":"#FFD700","bold":true},{"text":"»! Здесь предстоит очень внимательно следить за местностью.","color":"#F4F4F5"}]
-execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 1 1.15
-title @a times 5 55 15
-title @a title ["",{"text":"✦ Эффект ","color":"#F472B6","bold":true},{"text":"М","color":"#C084FC","bold":true},{"text":"а","color":"#C084FC","bold":true,"obfuscated":true},{"text":"нделы ✦","color":"#C084FC","bold":true}]
-title @a subtitle {"text":"Внимательность — твой главный инструмент","color":"#A1A1AA"}
-schedule function mandela:tutorial/step_2 55t
+scoreboard players set #btn_cd mandela_state 20
+schedule clear mandela:tutorial/step_2
+schedule clear mandela:tutorial/step_3
+schedule clear mandela:tutorial/step_4
+
+function mandela:anomalies/reset_tutorial
+tp @a 430.5 129.0 -524.5 0 0
+execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 1 1.1
+
+execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#FFD700","bold":true},{"text":"[✦ X1miya] ","color":"#FFD700","bold":true},{"text":"Добро пожаловать в учебную комнату! Правила просты: сначала ты ","color":"#F4F4F5"},{"text":"запоминаешь","color":"#38BDF8","bold":true},{"text":" интерьер до мельчайших деталей.","color":"#F4F4F5"}]
+execute if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#FFD700","bold":true},{"text":"[✦ X1miya] ","color":"#FFD700","bold":true},{"text":"Welcome to the Tutorial Room! First, you ","color":"#F4F4F5"},{"text":"memorize","color":"#38BDF8","bold":true},{"text":" every detail of the room.","color":"#F4F4F5"}]
+
+schedule function mandela:tutorial/step_2 90t replace

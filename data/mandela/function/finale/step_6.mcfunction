@@ -1,1 +1,4 @@
-function mandela:ui/show_rate
+scoreboard players set #phase mandela_state 0
+execute at @a run playsound minecraft:entity.firework_rocket.twinkle master @a ~ ~ ~ 0.8 1.0
+execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Спасибо за игру! Нажмите на терминалы в зале или ","color":"#F4F4F5"},{"text":"[ ↻ Играть снова ]","color":"#FFD700","bold":true,"click_event":{"action":"run_command","command":"/trigger lobby set 1"},"hover_event":{"action":"show_text","value":{"text":"Вернуться в Стартовое Лобби","color":"#FFD700"}}}]
+execute if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Thanks for playing! Use the hall terminals or ","color":"#F4F4F5"},{"text":"[ ↻ Play Again ]","color":"#FFD700","bold":true,"click_event":{"action":"run_command","command":"/trigger lobby set 1"},"hover_event":{"action":"show_text","value":{"text":"Return to Start Lobby","color":"#FFD700"}}}]
