@@ -39,7 +39,7 @@ summon minecraft:interaction 503.2 130.0 -530.5 {Tags:["v2_npc","v2_lobby_ent","
 summon minecraft:text_display 503.2 132.3 -530.5 {Tags:["v2_npc","v2_lobby_ent","holo_npc_galax_start"],alignment:"center",billboard:"vertical",background:1711276032,default_background:0b,line_width:190,see_through:0b,shadow:1b,brightness:{block:15,sky:15},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.58f,0.58f,0.58f],translation:[0.0f,0.0f,0.0f]},text:{"text":"","extra":[{"text":"✦ GALaX007\n","color":"#38BDF8","bold":true},{"text":"Архитектор · WorldForge\n","color":"#F4F4F5","bold":false},{"text":"[ПКМ · Поговорить]","color":"#A1A1AA","bold":false}]}}
 
 # CAlllTAN (Far Right)
-summon minecraft:mannequin 505.5 130.0 -529.5 {Rotation:[24.0f,0.0f],Tags:["v2_npc","v2_lobby_ent","npc_start_callltan"],immovable:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,hide_description:1b,profile:{id:[I;1,2,3,7],properties:[{name:"textures",value:"ewogICJ0aW1lc3RhbXAiIDogMTc5NTA5NjgyMzI3NywKICAicHJvZmlsZUlkIiA6ICI4YTk4NTMyMTkxMWQ0NTBiYWJkMzlhYTIyYjI3NGE5NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJDQWxsbFRBTiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYmY1N2E1ZDNmMWIyODU0NDViZDFjOGExMjhlZjU3MDRkNWQwNWQxZTM0MmY5MzA3ZmE4NGNjZDBmYzAyZjRjIgogICAgfQogIH0KfQ=="}]}}
+summon minecraft:mannequin 505.5 130.0 -529.5 {Rotation:[24.0f,0.0f],Tags:["v2_npc","v2_lobby_ent","npc_start_callltan"],immovable:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,hide_description:1b,profile:{id:[I;1,2,3,7],model:"slim",properties:[{name:"textures",value:"ewogICJ0aW1lc3RhbXAiIDogMTc5NTA5NjgyMzI3NywKICAicHJvZmlsZUlkIiA6ICI4YTk4NTMyMTkxMWQ0NTBiYWJkMzlhYTIyYjI3NGE5NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJDQWxsbFRBTiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYmY1N2E1ZDNmMWIyODU0NDViZDFjOGExMjhlZjU3MDRkNWQwNWQxZTM0MmY5MzA3ZmE4NGNjZDBmYzAyZjRjIgogICAgfQogIH0KfQ=="}]}}
 summon minecraft:interaction 505.5 130.0 -529.5 {Tags:["v2_npc","v2_lobby_ent","ui_npc_start_callltan"],width:0.85f,height:2.05f,response:1b}
 summon minecraft:text_display 505.5 132.3 -529.5 {Tags:["v2_npc","v2_lobby_ent","holo_npc_callltan_start"],alignment:"center",billboard:"vertical",background:1711276032,default_background:0b,line_width:190,see_through:0b,shadow:1b,brightness:{block:15,sky:15},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.58f,0.58f,0.58f],translation:[0.0f,0.0f,0.0f]},text:{"text":"","extra":[{"text":"◆ CAlllTAN\n","color":"#00FF88","bold":true},{"text":"Билдер · QA\n","color":"#F4F4F5","bold":false},{"text":"[ПКМ · Поговорить]","color":"#A1A1AA","bold":false}]}}
 
@@ -51,7 +51,7 @@ function mandela:anomalies/reset_9
 scoreboard players set #intro_played mandela_state 0
 scoreboard players set #intro_delay mandela_state -1
 scoreboard players reset @a mandela_join
-scoreboard players set #v2_pre4_synced mandela_state 1
+scoreboard players set #v2_pre4_v2_synced mandela_state 1
 
 function mandela:lobby/refresh_hub_displays
 
