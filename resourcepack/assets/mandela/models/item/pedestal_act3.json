@@ -1,0 +1,824 @@
+{
+  "textures": {
+    "particle": "mandela:item/obsidian_hull",
+    "obsidian_hull": "mandela:item/obsidian_hull",
+    "pedestal_rune_violet": "mandela:item/pedestal_rune_violet",
+    "amethyst_crystal": "mandela:item/amethyst_crystal",
+    "violet_glow": "mandela:item/violet_glow"
+  },
+  "elements": [
+    {
+      "from": [
+        1.6,
+        0.0,
+        1.6
+      ],
+      "to": [
+        14.4,
+        2.2,
+        14.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#obsidian_hull"
+        },
+        "south": {
+          "texture": "#obsidian_hull"
+        },
+        "east": {
+          "texture": "#obsidian_hull"
+        },
+        "west": {
+          "texture": "#obsidian_hull"
+        },
+        "up": {
+          "texture": "#obsidian_hull"
+        },
+        "down": {
+          "texture": "#obsidian_hull"
+        }
+      }
+    },
+    {
+      "from": [
+        1.6,
+        0.0,
+        1.6
+      ],
+      "to": [
+        14.4,
+        2.2,
+        14.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#obsidian_hull"
+        },
+        "south": {
+          "texture": "#obsidian_hull"
+        },
+        "east": {
+          "texture": "#obsidian_hull"
+        },
+        "west": {
+          "texture": "#obsidian_hull"
+        },
+        "up": {
+          "texture": "#obsidian_hull"
+        },
+        "down": {
+          "texture": "#obsidian_hull"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          1.1,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        2.6,
+        2.2,
+        2.6
+      ],
+      "to": [
+        13.4,
+        3.4,
+        13.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      }
+    },
+    {
+      "from": [
+        2.6,
+        2.2,
+        2.6
+      ],
+      "to": [
+        13.4,
+        3.4,
+        13.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          2.8,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        4.1,
+        3.4,
+        4.1
+      ],
+      "to": [
+        11.9,
+        12.4,
+        11.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "south": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "east": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "west": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "up": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "down": {
+          "texture": "#pedestal_rune_violet"
+        }
+      }
+    },
+    {
+      "from": [
+        4.1,
+        3.4,
+        4.1
+      ],
+      "to": [
+        11.9,
+        12.4,
+        11.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "south": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "east": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "west": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "up": {
+          "texture": "#pedestal_rune_violet"
+        },
+        "down": {
+          "texture": "#pedestal_rune_violet"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          7.9,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        3.6,
+        7.2,
+        3.6
+      ],
+      "to": [
+        12.4,
+        8.4,
+        12.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      }
+    },
+    {
+      "from": [
+        3.6,
+        7.2,
+        3.6
+      ],
+      "to": [
+        12.4,
+        8.4,
+        12.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          7.8,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        2.4,
+        12.4,
+        2.4
+      ],
+      "to": [
+        13.6,
+        14.2,
+        13.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#obsidian_hull"
+        },
+        "south": {
+          "texture": "#obsidian_hull"
+        },
+        "east": {
+          "texture": "#obsidian_hull"
+        },
+        "west": {
+          "texture": "#obsidian_hull"
+        },
+        "up": {
+          "texture": "#obsidian_hull"
+        },
+        "down": {
+          "texture": "#obsidian_hull"
+        }
+      }
+    },
+    {
+      "from": [
+        2.4,
+        12.4,
+        2.4
+      ],
+      "to": [
+        13.6,
+        14.2,
+        13.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#obsidian_hull"
+        },
+        "south": {
+          "texture": "#obsidian_hull"
+        },
+        "east": {
+          "texture": "#obsidian_hull"
+        },
+        "west": {
+          "texture": "#obsidian_hull"
+        },
+        "up": {
+          "texture": "#obsidian_hull"
+        },
+        "down": {
+          "texture": "#obsidian_hull"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          13.3,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        2.0,
+        14.2,
+        2.0
+      ],
+      "to": [
+        14.0,
+        15.0,
+        14.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        14.2,
+        2.0
+      ],
+      "to": [
+        14.0,
+        15.0,
+        14.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          14.6,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        4.4,
+        15.0,
+        4.4
+      ],
+      "to": [
+        11.6,
+        15.6,
+        11.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#violet_glow"
+        },
+        "south": {
+          "texture": "#violet_glow"
+        },
+        "east": {
+          "texture": "#violet_glow"
+        },
+        "west": {
+          "texture": "#violet_glow"
+        },
+        "up": {
+          "texture": "#violet_glow"
+        },
+        "down": {
+          "texture": "#violet_glow"
+        }
+      }
+    },
+    {
+      "from": [
+        4.4,
+        15.0,
+        4.4
+      ],
+      "to": [
+        11.6,
+        15.6,
+        11.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#violet_glow"
+        },
+        "south": {
+          "texture": "#violet_glow"
+        },
+        "east": {
+          "texture": "#violet_glow"
+        },
+        "west": {
+          "texture": "#violet_glow"
+        },
+        "up": {
+          "texture": "#violet_glow"
+        },
+        "down": {
+          "texture": "#violet_glow"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          15.3,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        7.2,
+        14.4,
+        1.8
+      ],
+      "to": [
+        8.8,
+        17.2,
+        3.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          14.4,
+          2.4
+        ]
+      }
+    },
+    {
+      "from": [
+        7.2,
+        14.4,
+        13.0
+      ],
+      "to": [
+        8.8,
+        17.2,
+        14.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          14.4,
+          13.6
+        ]
+      }
+    },
+    {
+      "from": [
+        1.8,
+        14.4,
+        7.2
+      ],
+      "to": [
+        3.0,
+        17.2,
+        8.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          2.4,
+          14.4,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        13.0,
+        14.4,
+        7.2
+      ],
+      "to": [
+        14.2,
+        17.2,
+        8.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#amethyst_crystal"
+        },
+        "south": {
+          "texture": "#amethyst_crystal"
+        },
+        "east": {
+          "texture": "#amethyst_crystal"
+        },
+        "west": {
+          "texture": "#amethyst_crystal"
+        },
+        "up": {
+          "texture": "#amethyst_crystal"
+        },
+        "down": {
+          "texture": "#amethyst_crystal"
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          13.6,
+          14.4,
+          8
+        ]
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        65,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        65,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -1.0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2.0,
+        0
+      ],
+      "scale": [
+        0.35,
+        0.35,
+        0.35
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        10,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  }
+}

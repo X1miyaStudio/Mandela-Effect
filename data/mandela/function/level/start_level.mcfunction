@@ -10,6 +10,7 @@ schedule clear mandela:tutorial/practice_start
 schedule clear mandela:tutorial/finish
 schedule clear mandela:finale/start
 
+gamemode adventure @a[team=!X1miyaStudio,gamemode=!spectator]
 effect clear @a minecraft:blindness
 effect clear @a minecraft:darkness
 clear @a minecraft:spyglass

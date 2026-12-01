@@ -36,5 +36,15 @@ execute if score #phase mandela_state matches 3 run function mandela:level/timer
 # 3D Interaction entity polling (Spyglass-safe RMB + LMB)
 function mandela:ui/handle_interactions
 
+# Zero-drop item & XP orb cleanup + 1.21.11 reach/break protection
+kill @e[type=minecraft:item]
+kill @e[type=minecraft:experience_orb]
+execute as @a[team=!X1miyaStudio] run attribute @s minecraft:block_interaction_range base set 0.0
+execute as @a[team=!X1miyaStudio] run attribute @s minecraft:block_break_speed base set 0.0
+execute as @a[team=!X1miyaStudio] run attribute @s minecraft:entity_interaction_range base set 5.5
+execute as @a[team=X1miyaStudio] run attribute @s minecraft:block_interaction_range base set 4.5
+execute as @a[team=X1miyaStudio] run attribute @s minecraft:block_break_speed base set 1.0
+execute as @a[team=X1miyaStudio] run attribute @s minecraft:entity_interaction_range base set 3.0
+
 # Legacy house portal & void safety bounds
 function mandela:world/check_legacy

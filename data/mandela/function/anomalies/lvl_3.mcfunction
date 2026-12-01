@@ -17,16 +17,16 @@ execute if score #anomaly_id mandela_state matches 2 run data modify entity @e[t
 execute if score #anomaly_id mandela_state matches 3 run data modify entity @e[type=minecraft:armor_stand,tag=r3_knight,limit=1] equipment.head set value {id:"minecraft:wither_skeleton_skull",count:1}
 execute if score #anomaly_id mandela_state matches 3 run data modify entity @e[type=minecraft:armor_stand,tag=r3_knight,limit=1] equipment.mainhand set value {id:"minecraft:netherite_axe",count:1}
 execute if score #anomaly_id mandela_state matches 3 run data modify entity @e[type=minecraft:armor_stand,tag=r3_knight,limit=1] Pose.Head set value [8.0f,-38.0f,0.0f]
-execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -435 minecraft:black_wall_banner[facing=east]
-execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -434 minecraft:black_wall_banner[facing=east]
-execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -433 minecraft:black_wall_banner[facing=east]
+execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -435 minecraft:black_wall_banner[facing=east] strict
+execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -434 minecraft:black_wall_banner[facing=east] strict
+execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -433 minecraft:black_wall_banner[facing=east] strict
 
 # Zone 4: Archery target becomes plain hay bale, bow becomes crossbow, lantern turns blue
 execute if score #anomaly_id mandela_state matches 4 run setblock 505 130 -434 minecraft:hay_block[axis=y]
-execute if score #anomaly_id mandela_state matches 4 run setblock 504 130 -436 minecraft:soul_lantern[hanging=false]
+execute if score #anomaly_id mandela_state matches 4 run setblock 504 130 -436 minecraft:soul_lantern[hanging=false] strict
 execute if score #anomaly_id mandela_state matches 4 run data modify entity @e[type=minecraft:item_display,tag=r3_bow,limit=1] item set value {id:"minecraft:crossbow",count:1}
 
 # Zone 5: Red candles turn black & extinguish, compass becomes recovery compass, chair reverses
-execute if score #anomaly_id mandela_state matches 5 run setblock 492 130 -438 minecraft:black_candle[candles=3,lit=false]
+execute if score #anomaly_id mandela_state matches 5 run setblock 492 130 -438 minecraft:black_candle[candles=3,lit=false] strict
 execute if score #anomaly_id mandela_state matches 5 run setblock 493 129 -439 minecraft:dark_oak_stairs[facing=east]
 execute if score #anomaly_id mandela_state matches 5 run data modify entity @e[type=minecraft:item_display,tag=r3_compass,limit=1] item set value {id:"minecraft:recovery_compass",count:1}

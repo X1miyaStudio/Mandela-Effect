@@ -3,6 +3,10 @@
 # Clears interaction & attack NBT on all interaction entities every tick.
 # =====================================================================
 
+# Track whether a valid 3D button/zone click fired this tick (for SoundCell optical lock cue)
+scoreboard players set #ui_cd_was0 mandela_state 0
+execute if score #btn_cd mandela_state matches 0 run scoreboard players set #ui_cd_was0 mandela_state 1
+
 # Start Lobby buttons
 execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] run scoreboard players set #btn_cd mandela_state 15
 execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 15 if entity @s[nbt={interaction:{}}] run function mandela:intro/start
@@ -170,6 +174,9 @@ execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd man
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ СЕКРЕТ] ","color":"#C084FC","bold":true},{"text":"«Там НИЧЕГО нет»... а пасхалка всё-таки была!","color":"#F4F4F5"}]
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ SECRET] ","color":"#C084FC","bold":true},{"text":"\"There is NOTHING there\"... or is there?!","color":"#F4F4F5"}]
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] run scoreboard players set #btn_cd mandela_state 15
+
+# Play SoundCell optical target-lock ping on valid 3D button/zone click (speed_up plays its own cue)
+execute if score #ui_cd_was0 mandela_state matches 1 if score #btn_cd mandela_state matches 1.. unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={attack:{}}] unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={interaction:{}}] at @a run playsound mandela:sfx.scanner_lock master @a ~ ~ ~ 100 1 1
 
 # Always clear interaction and attack data at the end of every tick
 execute as @e[type=minecraft:interaction] run data remove entity @s interaction

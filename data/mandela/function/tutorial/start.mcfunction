@@ -10,6 +10,7 @@ schedule clear mandela:level/shift_fx_2
 schedule clear mandela:level/begin_answer
 schedule clear mandela:level/reveal_end
 
+gamemode adventure @a[team=!X1miyaStudio,gamemode=!spectator]
 kill @e[tag=room_mem_ent]
 kill @e[tag=room_anom_ent]
 kill @e[tag=room_reveal_ent]

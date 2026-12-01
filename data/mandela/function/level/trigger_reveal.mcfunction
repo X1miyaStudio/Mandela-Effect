@@ -1,3 +1,4 @@
+execute at @a run playsound mandela:sfx.reveal_aha master @a ~ ~ ~ 100 1 1
 execute if score #active_level mandela_state matches 0 run function mandela:anomalies/reveal_tutorial
 execute if score #active_level mandela_state matches 1 run function mandela:anomalies/reveal_1
 execute if score #active_level mandela_state matches 2 run function mandela:anomalies/reveal_2

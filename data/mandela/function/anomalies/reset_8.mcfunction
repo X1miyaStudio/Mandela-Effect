@@ -30,17 +30,18 @@ setblock 532 131 -395 minecraft:cyan_stained_glass
 setblock 532 132 -395 minecraft:end_rod[facing=up]
 
 # --- Zone 4: South Operator Triple-Monitor Console (X=531..533, Z=-391..-390) ---
+fill 531 129 -389 533 132 -389 minecraft:polished_blackstone
 fill 531 129 -390 533 129 -390 minecraft:polished_blackstone
-setblock 531 130 -390 minecraft:heavy_weighted_pressure_plate
-setblock 532 130 -390 minecraft:heavy_weighted_pressure_plate
-setblock 533 130 -390 minecraft:heavy_weighted_pressure_plate
-setblock 531 131 -390 minecraft:cyan_wall_banner[facing=north]
-setblock 532 131 -390 minecraft:cyan_wall_banner[facing=north]
-setblock 533 131 -390 minecraft:cyan_wall_banner[facing=north]
+setblock 531 130 -390 minecraft:heavy_weighted_pressure_plate strict
+setblock 532 130 -390 minecraft:heavy_weighted_pressure_plate strict
+setblock 533 130 -390 minecraft:heavy_weighted_pressure_plate strict
+setblock 531 131 -390 minecraft:cyan_wall_banner[facing=north] strict
+setblock 532 131 -390 minecraft:cyan_wall_banner[facing=north] strict
+setblock 533 131 -390 minecraft:cyan_wall_banner[facing=north] strict
 setblock 532 129 -391 minecraft:polished_blackstone_stairs[facing=north,half=bottom]
 
 # --- Zone 5: NW Emergency Power Breaker Panel (X=526..527, Z=-400) ---
 setblock 526 129 -400 minecraft:waxed_copper_block
 setblock 526 130 -400 minecraft:waxed_copper_bulb[lit=true,powered=false]
 setblock 526 131 -400 minecraft:lightning_rod[facing=up]
-setblock 527 130 -400 minecraft:lever[face=wall,facing=east,powered=false]
+setblock 527 130 -400 minecraft:lever[face=wall,facing=east,powered=false] strict

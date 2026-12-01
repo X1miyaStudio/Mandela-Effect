@@ -7,6 +7,7 @@ kill @e[tag=room_mem_ent]
 effect give @a minecraft:darkness 2 0 true
 effect give @a minecraft:blindness 2 0 true
 
+execute at @a run playsound mandela:sfx.reality_shift master @a ~ ~ ~ 100 1 1
 execute at @a run playsound minecraft:block.respawn_anchor.deplete master @a ~ ~ ~ 0.7 0.75
 execute at @a run playsound minecraft:entity.enderman.stare master @a ~ ~ ~ 0.5 0.85
 execute at @a run particle minecraft:reverse_portal ~ ~1.0 ~ 0.6 0.6 0.6 0.08 45

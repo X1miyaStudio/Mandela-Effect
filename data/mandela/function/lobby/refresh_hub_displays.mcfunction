@@ -146,6 +146,51 @@ execute if loaded 512 128 -475 if score #act3_unlocked mandela_state matches 0 i
 execute if loaded 512 128 -475 if score #act3_unlocked mandela_state matches 1 if score #level12_done mandela_state matches 0 run setblock 512 128 -475 minecraft:amethyst_block
 execute if loaded 512 128 -475 if score #level12_done mandela_state matches 1 run setblock 512 128 -475 minecraft:emerald_block
 
+# Dynamic 3D Resource Pack Pedestal Models (ped_model_1..ped_model_12)
+# Act I (Rooms 1-4: pedestal_act1 -> pedestal_cleared)
+execute if score #level1_done mandela_state matches 0 as @e[tag=ped_model_1] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act1"}}
+execute if score #level1_done mandela_state matches 1 as @e[tag=ped_model_1] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+execute if score #level2_done mandela_state matches 0 as @e[tag=ped_model_2] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act1"}}
+execute if score #level2_done mandela_state matches 1 as @e[tag=ped_model_2] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+execute if score #level3_done mandela_state matches 0 as @e[tag=ped_model_3] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act1"}}
+execute if score #level3_done mandela_state matches 1 as @e[tag=ped_model_3] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+execute if score #level4_done mandela_state matches 0 as @e[tag=ped_model_4] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act1"}}
+execute if score #level4_done mandela_state matches 1 as @e[tag=ped_model_4] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+# Act II (Rooms 5-8: pedestal_locked -> pedestal_act2 -> pedestal_cleared)
+execute if score #act2_unlocked mandela_state matches 0 if score #level5_done mandela_state matches 0 as @e[tag=ped_model_5] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act2_unlocked mandela_state matches 1 if score #level5_done mandela_state matches 0 as @e[tag=ped_model_5] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act2"}}
+execute if score #level5_done mandela_state matches 1 as @e[tag=ped_model_5] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+execute if score #act2_unlocked mandela_state matches 0 if score #level6_done mandela_state matches 0 as @e[tag=ped_model_6] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act2_unlocked mandela_state matches 1 if score #level6_done mandela_state matches 0 as @e[tag=ped_model_6] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act2"}}
+execute if score #level6_done mandela_state matches 1 as @e[tag=ped_model_6] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+execute if score #act2_unlocked mandela_state matches 0 if score #level7_done mandela_state matches 0 as @e[tag=ped_model_7] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act2_unlocked mandela_state matches 1 if score #level7_done mandela_state matches 0 as @e[tag=ped_model_7] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act2"}}
+execute if score #level7_done mandela_state matches 1 as @e[tag=ped_model_7] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+execute if score #act2_unlocked mandela_state matches 0 if score #level8_done mandela_state matches 0 as @e[tag=ped_model_8] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act2_unlocked mandela_state matches 1 if score #level8_done mandela_state matches 0 as @e[tag=ped_model_8] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act2"}}
+execute if score #level8_done mandela_state matches 1 as @e[tag=ped_model_8] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+# Act III (Rooms 9-12: pedestal_locked -> pedestal_act3 -> pedestal_cleared)
+execute if score #act3_unlocked mandela_state matches 0 if score #level9_done mandela_state matches 0 as @e[tag=ped_model_9] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act3_unlocked mandela_state matches 1 if score #level9_done mandela_state matches 0 as @e[tag=ped_model_9] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act3"}}
+execute if score #level9_done mandela_state matches 1 as @e[tag=ped_model_9] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+execute if score #act3_unlocked mandela_state matches 0 if score #level10_done mandela_state matches 0 as @e[tag=ped_model_10] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act3_unlocked mandela_state matches 1 if score #level10_done mandela_state matches 0 as @e[tag=ped_model_10] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act3"}}
+execute if score #level10_done mandela_state matches 1 as @e[tag=ped_model_10] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+execute if score #act3_unlocked mandela_state matches 0 if score #level11_done mandela_state matches 0 as @e[tag=ped_model_11] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act3_unlocked mandela_state matches 1 if score #level11_done mandela_state matches 0 as @e[tag=ped_model_11] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act3"}}
+execute if score #level11_done mandela_state matches 1 as @e[tag=ped_model_11] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
+execute if score #act3_unlocked mandela_state matches 0 if score #level12_done mandela_state matches 0 as @e[tag=ped_model_12] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_locked"}}
+execute if score #act3_unlocked mandela_state matches 1 if score #level12_done mandela_state matches 0 as @e[tag=ped_model_12] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_act3"}}
+execute if score #level12_done mandela_state matches 1 as @e[tag=ped_model_12] run data modify entity @s item set value {id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:pedestal_cleared"}}
+
 # Pedestals 01..04 (Act I — RU & EN)
 execute if score #lang mandela_state matches 0 if score #level1_done mandela_state matches 0 as @e[tag=holo_lvl_1] run data modify entity @s text set value {text:"01 · Каминный Зал\n",color:"#FFD700",bold:true,extra:[{text:"[▸ ИГРАТЬ]",color:"#00FF88",bold:false}]}
 execute if score #lang mandela_state matches 0 if score #level1_done mandela_state matches 1 as @e[tag=holo_lvl_1] run data modify entity @s text set value {text:"01 · Каминный Зал\n",color:"#FFD700",bold:true,extra:[{text:"[✓ ПРОЙДЕНО]",color:"#4ADE80",bold:false}]}

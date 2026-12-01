@@ -33,6 +33,11 @@
 * 🧠 **Subtle Psychological Mandela Shifts (6 Outcomes per Room):** Every room features **5 rich interior zones** with believable false-memory mutations + **Outcome #6 — "No Anomaly"** (a true Mandela Effect!), with anti-repeat logic preventing identical back-to-back anomalies.
 * 🔭 **Zoom-Safe Anomaly Scanner:** Players receive the Anomaly Scanner (`minecraft:spyglass`) in both Memorize and Answer phases — **RMB** zooms cleanly without ever misclicking 3D hitboxes, while **LMB on an object** (or empty-hand RMB / compact chat buttons) locks in your answer.
 * 💡 **In-Room Anomaly Reveal & 1-Click Flow:** After every answer, particles and a 3D marker highlight the exact mutation right inside the room, explain what changed, and offer instant `[ ▸ Next Room ]` · `[ ↻ Replay ]` · `[ ✦ Levels Hub ]` buttons.
+* 🎨 **Bundled V2.0 Native 1.21.11 Resource Pack (`resourcepack/` & `resources.zip` — No OptiFine):**
+  * **12 Custom 3D Models (`minecraft:item_model`):** Sculpted Chrono-Optical Anomaly Scanner (3D handheld + 2D GUI icon), floating Chrono-Eye emblem, Gold/Cyan/Emerald sci-fi consoles, dynamic Act I–III / Locked / Cleared room pedestals, Phase 4 Anomaly Beacon prism, and the Finale Reality-Keeper Trophy.
+  * **Custom Chrono-Scanner Spyglass HUD:** Crisp 256×256 cyan/violet optical reticle (`spyglass_scope.png`) with seamless widescreen framing and unobstructed center sightline.
+  * **7 Custom OGG Audio Cues (`mandela:sfx.*`):** Hand-synthesized SoundCell cues for Reality Shifts, Scanner Locks, Reveal moments, Correct/Wrong feedback, Watcher Dread, and Finale/Intro fanfares.
+* 🛡️ **4-Layer Zero-Drop & Zero-Break Protection:** Verified 1.21.11 gamerules (`block_drops false`, `entity_drops false`, `mob_drops false`, `mob_griefing false`), tick-level item/XP orb cleanup, player reach & break-speed attribute locks (`block_interaction_range 0.0`, `block_break_speed 0.0`, `entity_interaction_range 5.5` for non-builders), and automatic Adventure Mode enforcement on every room entry.
 * 🎬 **1.21.11 Native Camera Intro & OptiFine-Free 3D UI:** Smooth `item_display` camera flyover, sculpted `block_display` + `item_display` consoles, and native `minecraft:mannequin` NPCs (**X1miya** & **GALaX007**).
 * ⏱️ **3 Balanced Modes & No-OP LAN / Aternos Co-op:**
   * **Classic (`35s / 35s` + physical `[⚡ Ready]` terminal):** Thoughtful observation pace with Act I → II → III progression.
@@ -45,8 +50,8 @@
 
 ### 🚀 Installation & Commands
 
-1. Extract the world into `.minecraft/saves/` (or place the datapack into `saves/Mandela Effect/datapacks/mandela`).
-2. Launch **Minecraft Java 1.21.11** (no OptiFine needed) and run `/reload` — the V2.0 complex builds automatically on first load.
+1. Extract the world into `.minecraft/saves/` (the bundled `resources.zip` inside the world folder loads the V2.0 Resource Pack automatically — or place the `resourcepack/` folder / ZIP into `.minecraft/resourcepacks/` and the datapack into `saves/Mandela Effect/datapacks/mandela`).
+2. Launch **Minecraft Java 1.21.11** (no OptiFine needed) and run `/reload` — the V2.0 complex, 3D RP consoles, and zero-drop protection build and sync automatically on first load.
 3. Useful commands:
    * `/trigger lobby` — return to the Memory Center (Start Lobby)
    * `/trigger stats` — view run statistics & records

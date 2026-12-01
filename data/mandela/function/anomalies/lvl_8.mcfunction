@@ -17,13 +17,13 @@ execute if score #anomaly_id mandela_state matches 3 run setblock 532 130 -395 m
 execute if score #anomaly_id mandela_state matches 3 run setblock 532 131 -395 minecraft:purple_stained_glass
 
 # Zone 4: South Operator Console — center monitor crashes red & operator chair rotates sideways
-execute if score #anomaly_id mandela_state matches 4 run setblock 532 131 -390 minecraft:red_wall_banner[facing=north]
-execute if score #anomaly_id mandela_state matches 4 run setblock 532 130 -390 minecraft:air
+execute if score #anomaly_id mandela_state matches 4 run setblock 532 131 -390 minecraft:red_wall_banner[facing=north] strict
+execute if score #anomaly_id mandela_state matches 4 run setblock 532 130 -390 minecraft:air strict
 execute if score #anomaly_id mandela_state matches 4 run setblock 532 129 -391 minecraft:polished_blackstone_stairs[facing=east,half=bottom]
 
 # Zone 5: NW Emergency Breaker — power bulb goes dark, breaker trips & redstone warning torch ignites
 execute if score #anomaly_id mandela_state matches 5 run setblock 526 130 -400 minecraft:waxed_copper_bulb[lit=false,powered=false]
-execute if score #anomaly_id mandela_state matches 5 run setblock 527 130 -400 minecraft:lever[face=wall,facing=east,powered=true]
-execute if score #anomaly_id mandela_state matches 5 run setblock 526 131 -400 minecraft:redstone_torch[lit=true]
+execute if score #anomaly_id mandela_state matches 5 run setblock 527 130 -400 minecraft:lever[face=wall,facing=east,powered=true] strict
+execute if score #anomaly_id mandela_state matches 5 run setblock 526 131 -400 minecraft:redstone_torch[lit=true] strict
 
 # Zone 6: True Mandela Effect (No Changes)

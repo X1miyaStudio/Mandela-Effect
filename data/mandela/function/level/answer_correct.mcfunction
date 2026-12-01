@@ -10,6 +10,7 @@ kill @e[tag=room_anom_ent]
 clear @a minecraft:spyglass
 title @a actionbar ""
 
+execute at @a run playsound mandela:sfx.anomaly_correct master @a ~ ~ ~ 100 1 1
 execute at @a run playsound minecraft:entity.player.levelup master @a ~ ~ ~ 0.9 1.25
 execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 0.9 1.4
 

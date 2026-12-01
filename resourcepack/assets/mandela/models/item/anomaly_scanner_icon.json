@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mandela:item/anomaly_scanner_icon"
+  }
+}

@@ -28,6 +28,6 @@ advancement grant @a only globe:version_v2
 setworldspawn 500 129 -512 180 0
 spawnpoint @a 500 129 -512 180 0
 
-scoreboard players set #v2_carbon_built mandela_state 1
+scoreboard players set #v2_rp_built mandela_state 1
 function mandela:build/restore_step1
 tellraw @a ["",{"text":"┃ ","color":"#FFD700","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Карта «Эффект Манделы V2.0» подготовлена к релизу! Спавн и датапак синхронизированы.","color":"#F4F4F5"}]

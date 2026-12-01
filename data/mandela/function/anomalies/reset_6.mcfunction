@@ -31,7 +31,7 @@ setblock 463 129 -390 minecraft:iron_block
 setblock 464 129 -390 minecraft:observer[facing=north]
 setblock 465 129 -390 minecraft:iron_block
 setblock 463 130 -390 minecraft:sea_lantern
-setblock 464 130 -390 minecraft:heavy_weighted_pressure_plate
+setblock 464 130 -390 minecraft:heavy_weighted_pressure_plate strict
 setblock 465 130 -390 minecraft:sea_lantern
 summon minecraft:item_display 464.5 131.25 -389.5 {Tags:["room_base_ent","room_ent_6","r6_scanner"],billboard:"vertical",brightness:{block:15,sky:15},item:{id:"minecraft:recovery_compass",count:1},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.62f,0.62f,0.62f],translation:[0.0f,0.0f,0.0f]}}
 
@@ -41,6 +41,6 @@ summon minecraft:armor_stand 458.5 129.0 -399.5 {Tags:["room_base_ent","room_ent
 
 # --- Zone 5: NE Vitals Monitor & Cryo-Canisters (X=469..470, Z=-400) ---
 setblock 470 129 -400 minecraft:iron_block
-setblock 470 130 -400 minecraft:cyan_candle[candles=4,lit=true]
+setblock 470 130 -400 minecraft:cyan_candle[candles=4,lit=true] strict
 setblock 469 129 -400 minecraft:water_cauldron[level=3]
-setblock 471 131 -400 minecraft:cyan_wall_banner[facing=west]
+setblock 471 131 -400 minecraft:cyan_wall_banner[facing=west] strict

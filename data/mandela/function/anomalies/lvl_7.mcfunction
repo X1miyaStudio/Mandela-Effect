@@ -14,13 +14,13 @@ execute if score #anomaly_id mandela_state matches 2 run data modify entity @e[t
 
 # Zone 3: South Sun-Relief Shrine — gold sun becomes lapis, lanterns turn soul-blue, banner turns blue
 execute if score #anomaly_id mandela_state matches 3 run setblock 498 131 -390 minecraft:lapis_block
-execute if score #anomaly_id mandela_state matches 3 run setblock 497 130 -390 minecraft:soul_lantern[hanging=false]
-execute if score #anomaly_id mandela_state matches 3 run setblock 499 130 -390 minecraft:soul_lantern[hanging=false]
-execute if score #anomaly_id mandela_state matches 3 run setblock 498 132 -390 minecraft:blue_wall_banner[facing=north]
+execute if score #anomaly_id mandela_state matches 3 run setblock 497 130 -390 minecraft:soul_lantern[hanging=false] strict
+execute if score #anomaly_id mandela_state matches 3 run setblock 499 130 -390 minecraft:soul_lantern[hanging=false] strict
+execute if score #anomaly_id mandela_state matches 3 run setblock 498 132 -390 minecraft:blue_wall_banner[facing=north] strict
 
 # Zone 4: East Scribe's Lectern — manuscript vanishes from lectern & desk candles go dark
 execute if score #anomaly_id mandela_state matches 4 run setblock 503 129 -395 minecraft:lectern[facing=west,has_book=false]
-execute if score #anomaly_id mandela_state matches 4 run setblock 504 130 -394 minecraft:yellow_candle[candles=1,lit=false]
+execute if score #anomaly_id mandela_state matches 4 run setblock 504 130 -394 minecraft:yellow_candle[candles=1,lit=false] strict
 
 # Zone 5: NE Cartographer's Shrine — lodestone becomes stone bricks, compass becomes clock, table becomes barrel
 execute if score #anomaly_id mandela_state matches 5 run setblock 503 129 -400 minecraft:chiseled_stone_bricks

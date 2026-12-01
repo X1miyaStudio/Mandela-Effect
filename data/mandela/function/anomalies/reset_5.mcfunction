@@ -31,4 +31,4 @@ setblock 436 130 -394 minecraft:sea_pickle[pickles=3,waterlogged=false]
 setblock 424 129 -400 minecraft:waxed_copper_block
 setblock 424 130 -400 minecraft:waxed_copper_bulb[lit=true,powered=false]
 setblock 424 131 -400 minecraft:lightning_rod[facing=east]
-setblock 425 130 -400 minecraft:lever[face=wall,facing=east,powered=false]
+setblock 425 130 -400 minecraft:lever[face=wall,facing=east,powered=false] strict

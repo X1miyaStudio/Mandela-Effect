@@ -15,9 +15,9 @@ summon minecraft:text_display 430.5 134.18 -352.15 {Tags:["room_base_ent","room_
 fill 425 130 -362 425 131 -362 minecraft:polished_blackstone
 fill 425 130 -359 425 131 -359 minecraft:polished_blackstone
 fill 425 130 -356 425 131 -356 minecraft:polished_blackstone
-setblock 426 131 -362 minecraft:light_blue_wall_banner[facing=east]
-setblock 426 131 -359 minecraft:yellow_wall_banner[facing=east]
-setblock 426 131 -356 minecraft:cyan_wall_banner[facing=east]
+setblock 426 131 -362 minecraft:light_blue_wall_banner[facing=east] strict
+setblock 426 131 -359 minecraft:yellow_wall_banner[facing=east] strict
+setblock 426 131 -356 minecraft:cyan_wall_banner[facing=east] strict
 summon minecraft:item_display 426.12 131.15 -361.5 {Tags:["room_base_ent","room_ent_9","r9_poster1"],Rotation:[-90f,0f],item_display:"fixed",brightness:{block:15,sky:15},item:{id:"minecraft:heart_of_the_sea",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],scale:[0.55f,0.55f,0.08f],translation:[0f,0f,0f]}}
 summon minecraft:item_display 426.12 131.15 -358.5 {Tags:["room_base_ent","room_ent_9","r9_poster2"],Rotation:[-90f,0f],item_display:"fixed",brightness:{block:15,sky:15},item:{id:"minecraft:clock",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],scale:[0.55f,0.55f,0.08f],translation:[0f,0f,0f]}}
 summon minecraft:item_display 426.12 131.15 -355.5 {Tags:["room_base_ent","room_ent_9","r9_poster3"],Rotation:[-90f,0f],item_display:"fixed",brightness:{block:15,sky:15},item:{id:"minecraft:compass",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],scale:[0.55f,0.55f,0.08f],translation:[0f,0f,0f]}}
@@ -26,10 +26,11 @@ summon minecraft:item_display 426.12 131.15 -355.5 {Tags:["room_base_ent","room_
 fill 436 129 -359 436 130 -359 minecraft:air
 setblock 435 130 -360 minecraft:iron_block
 setblock 435 131 -360 minecraft:chiseled_tuff_bricks
-setblock 434 130 -360 minecraft:lever[face=wall,facing=west,powered=false]
-setblock 434 131 -360 minecraft:stone_button[face=wall,facing=west,powered=false]
-setblock 435 129 -359 minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]
-setblock 435 130 -359 minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+setblock 434 130 -360 minecraft:lever[face=wall,facing=west,powered=false] strict
+setblock 434 131 -360 minecraft:stone_button[face=wall,facing=west,powered=false] strict
+fill 435 129 -359 435 130 -359 minecraft:air strict
+setblock 435 129 -359 minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false] strict
+setblock 435 130 -359 minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false] strict
 
 # Zone 4: Middle Ceiling Fluorescent Grid Bar (aligned & bright at Z=-359)
 fill 428 135 -360 432 135 -358 minecraft:air

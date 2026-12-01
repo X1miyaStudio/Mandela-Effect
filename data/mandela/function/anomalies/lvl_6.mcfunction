@@ -24,7 +24,7 @@ execute if score #anomaly_id mandela_state matches 4 run data modify entity @e[t
 
 # Zone 5: NE Vitals & Canisters — water freezes to powder snow, candles extinguish, banner turns red
 execute if score #anomaly_id mandela_state matches 5 run setblock 469 129 -400 minecraft:powder_snow_cauldron[level=3]
-execute if score #anomaly_id mandela_state matches 5 run setblock 470 130 -400 minecraft:cyan_candle[candles=2,lit=false]
-execute if score #anomaly_id mandela_state matches 5 run setblock 471 131 -400 minecraft:red_wall_banner[facing=west]
+execute if score #anomaly_id mandela_state matches 5 run setblock 470 130 -400 minecraft:cyan_candle[candles=2,lit=false] strict
+execute if score #anomaly_id mandela_state matches 5 run setblock 471 131 -400 minecraft:red_wall_banner[facing=west] strict
 
 # Zone 6: True Mandela Effect (No Changes)

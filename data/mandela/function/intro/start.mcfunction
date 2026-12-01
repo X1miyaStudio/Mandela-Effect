@@ -18,6 +18,7 @@ gamemode spectator @a[tag=in_cutscene]
 execute as @a[tag=in_cutscene] run spectate @e[tag=intro_cam,limit=1] @s
 
 # Atmospheric activation audio
+execute at @a run playsound mandela:sfx.finale_fanfare master @a ~ ~ ~ 100 1 1
 execute at @a run playsound minecraft:block.beacon.activate master @a ~ ~ ~ 0.85 1.15
 execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 1.0 1.0
 

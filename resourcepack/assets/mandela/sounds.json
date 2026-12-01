@@ -1,0 +1,72 @@
+{
+  "sfx.reality_shift": {
+    "sounds": [
+      {
+        "name": "mandela:sfx/reality_shift",
+        "stream": false,
+        "volume": 1.0,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "sfx.scanner_lock": {
+    "sounds": [
+      {
+        "name": "mandela:sfx/scanner_lock",
+        "stream": false,
+        "volume": 0.95,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "sfx.reveal_aha": {
+    "sounds": [
+      {
+        "name": "mandela:sfx/reveal_aha",
+        "stream": false,
+        "volume": 1.0,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "sfx.anomaly_correct": {
+    "sounds": [
+      {
+        "name": "mandela:sfx/anomaly_correct",
+        "stream": false,
+        "volume": 1.0,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "sfx.anomaly_wrong": {
+    "sounds": [
+      {
+        "name": "mandela:sfx/anomaly_wrong",
+        "stream": false,
+        "volume": 0.95,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "sfx.watcher_dread": {
+    "sounds": [
+      {
+        "name": "mandela:sfx/watcher_dread",
+        "stream": false,
+        "volume": 0.85,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "sfx.finale_fanfare": {
+    "sounds": [
+      {
+        "name": "mandela:sfx/finale_fanfare",
+        "stream": false,
+        "volume": 1.0,
+        "attenuation_distance": 256
+      }
+    ]
+  }
+}

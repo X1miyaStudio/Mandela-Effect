@@ -22,6 +22,7 @@ kill @e[tag=room_mem_ent]
 kill @e[tag=room_anom_ent]
 kill @e[tag=room_reveal_ent]
 kill @e[type=minecraft:item]
+kill @e[type=minecraft:experience_orb]
 
 scoreboard players set #keep_prefs mandela_state 1
 function mandela:init_defaults

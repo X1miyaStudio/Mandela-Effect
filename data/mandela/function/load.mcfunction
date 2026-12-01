@@ -19,5 +19,7 @@ bossbar set mandela:progress color purple
 bossbar set mandela:progress style notched_12
 bossbar set mandela:progress players @a
 
+function mandela:admin/gamerules
+
 execute unless score #initialized mandela_state matches 1 run function mandela:init_defaults
-execute unless score #v2_carbon_built mandela_state matches 1 run function mandela:prepare_release
+execute unless score #v2_rp_built mandela_state matches 1 run function mandela:prepare_release

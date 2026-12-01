@@ -10,6 +10,7 @@ scoreboard players set #btn_cd mandela_state 10
 kill @e[tag=room_mem_ent]
 
 function mandela:level/update_actionbar
+execute at @a run playsound mandela:sfx.scanner_lock master @a ~ ~ ~ 100 1 1
 execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 1.0 1.35
 
 execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[⚡ ГОТОВ] ","color":"#00FF88","bold":true},{"text":"Таймер ускорен — Сдвиг Реальности через 2 секунды!","color":"#E4E4E7"}]
