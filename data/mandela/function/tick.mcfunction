@@ -9,7 +9,7 @@ scoreboard players enable @a skip
 # New-player join handling (LAN / Aternos no-OP safe)
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set #new_join_flag mandela_state 1
 execute as @a unless score @s mandela_join matches 1 run gamemode adventure @s[team=!X1miyaStudio]
-execute as @a unless score @s mandela_join matches 1 run spawnpoint @s 500 129 -512 180
+execute as @a unless score @s mandela_join matches 1 run spawnpoint @s 500 129 -512 180 0
 execute as @a unless score @s mandela_join matches 1 run tp @s 500.5 129.0 -511.5 180 0
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:entered_lobby
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set @s mandela_join 1

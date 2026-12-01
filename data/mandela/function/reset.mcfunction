@@ -50,8 +50,8 @@ effect clear @a
 title @a clear
 title @a actionbar ""
 
-setworldspawn 500 129 -512 180
-spawnpoint @a 500 129 -512 180
+setworldspawn 500 129 -512 180 0
+spawnpoint @a 500 129 -512 180 0
 tp @a 500.5 129.0 -511.5 180 0
 
 advancement grant @a only mandela:entered_lobby

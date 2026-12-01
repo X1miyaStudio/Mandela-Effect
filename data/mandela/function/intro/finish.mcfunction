@@ -9,7 +9,7 @@ tag @a remove in_cutscene
 execute as @a run spectate
 gamemode adventure @a[gamemode=spectator]
 tp @a 500.5 129.0 -511.5 180 0
-spawnpoint @a 500 129 -512
+spawnpoint @a 500 129 -512 180 0
 kill @e[tag=intro_cam]
 
 advancement grant @a only mandela:entered_lobby

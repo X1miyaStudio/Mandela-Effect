@@ -25,8 +25,8 @@ advancement grant @a only globe:x1miyastudio
 advancement grant @a only globe:authors
 advancement grant @a only globe:version_v2
 
-setworldspawn 500 129 -512 180
-spawnpoint @a 500 129 -512 180
+setworldspawn 500 129 -512 180 0
+spawnpoint @a 500 129 -512 180 0
 
 scoreboard players set #v2_carbon_built mandela_state 1
 function mandela:build/restore_step1
