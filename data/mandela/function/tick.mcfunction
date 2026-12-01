@@ -65,5 +65,13 @@ execute as @a[team=X1miyaStudio] run attribute @s minecraft:block_interaction_ra
 execute as @a[team=X1miyaStudio] run attribute @s minecraft:block_break_speed base set 1.0
 execute as @a[team=X1miyaStudio] run attribute @s minecraft:entity_interaction_range base set 3.0
 
+# Ambient drifting cherry-blossom petals in the Finale Celestial Garden when players are present
+execute if entity @a[x=650,y=166,z=-520,distance=..22] run scoreboard players add #garden_fx_t mandela_state 1
+execute if score #garden_fx_t mandela_state matches 6.. run scoreboard players set #garden_fx_t mandela_state 0
+execute if entity @a[x=650,y=166,z=-520,distance=..22] if score #garden_fx_t mandela_state matches 1 run particle minecraft:cherry_leaves 650.5 174.5 -542.0 8 2 3 0.02 6 force
+execute if entity @a[x=650,y=166,z=-520,distance=..22] if score #garden_fx_t mandela_state matches 2 run particle minecraft:cherry_leaves 650.5 174.5 -498.0 8 2 3 0.02 6 force
+execute if entity @a[x=650,y=166,z=-520,distance=..22] if score #garden_fx_t mandela_state matches 3 run particle minecraft:cherry_leaves 628.0 174.5 -520.0 3 2 8 0.02 6 force
+execute if entity @a[x=650,y=166,z=-520,distance=..22] if score #garden_fx_t mandela_state matches 4 run particle minecraft:cherry_leaves 672.0 174.5 -520.0 3 2 8 0.02 6 force
+
 # Void safety net -> return to Start Lobby if below Y=100
 execute as @a[y=-64,dy=164,gamemode=!spectator,gamemode=!creative,team=!X1miyaStudio] run function mandela:lobby/back_to_start
