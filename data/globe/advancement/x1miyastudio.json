@@ -11,7 +11,7 @@
     },
     "description": {
       "text": "Независимая студия разработки карт, датапаков и модов",
-      "color": "#A1A1AA"
+      "color": "gray"
     },
     "frame": "challenge",
     "show_toast": false,
@@ -19,7 +19,7 @@
     "hidden": false
   },
   "criteria": {
-    "req": {
+    "auto": {
       "trigger": "minecraft:tick"
     }
   },

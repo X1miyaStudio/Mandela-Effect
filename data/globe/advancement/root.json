@@ -6,12 +6,12 @@
     },
     "title": {
       "text": "Авторы карты",
-      "color": "#FFD700",
+      "color": "gold",
       "bold": true
     },
     "description": {
       "text": "Эффект Манделы · V2.0 (1.21.11)",
-      "color": "#A1A1AA"
+      "color": "gray"
     },
     "frame": "task",
     "show_toast": false,
@@ -20,7 +20,7 @@
     "background": "minecraft:block/deepslate_tiles"
   },
   "criteria": {
-    "req": {
+    "auto": {
       "trigger": "minecraft:tick"
     }
   }

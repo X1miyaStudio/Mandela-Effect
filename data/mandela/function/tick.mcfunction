@@ -16,10 +16,6 @@ execute as @a unless score @s mandela_join matches 1 run spawnpoint @s 500 129 -
 execute as @a unless score @s mandela_join matches 1 run tp @s 500.5 129.0 -511.5 180 0
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:root
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:entered_lobby
-execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:root
-execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:x1miyastudio
-execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:authors
-execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:version_v2
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set @s mandela_join 1
 execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run function mandela:intro/start
 execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run scoreboard players set #intro_played mandela_state 1

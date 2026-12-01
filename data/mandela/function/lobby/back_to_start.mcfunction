@@ -21,8 +21,13 @@ schedule clear mandela:level/spooky_3
 scoreboard players set #intro_timer mandela_state 0
 scoreboard players set #finale_timer mandela_state 0
 tag @a remove in_cutscene
-tp @e[type=minecraft:mannequin,tag=intro_hero] ~ -200 ~
-tp @e[type=minecraft:mannequin,tag=finale_hero] ~ -200 ~
+execute as @e[type=minecraft:mannequin,tag=intro_hero] run tp @s 500.5 -200.0 -511.5
+tag @e[type=minecraft:mannequin,tag=intro_hero] add discard_mannequin
+tag @e[type=minecraft:mannequin,tag=intro_hero] remove intro_hero
+execute as @e[type=minecraft:mannequin,tag=finale_hero] run tp @s 650.5 -200.0 -511.5
+tag @e[type=minecraft:mannequin,tag=finale_hero] add discard_mannequin
+tag @e[type=minecraft:mannequin,tag=finale_hero] remove finale_hero
+schedule function mandela:admin/dispose_mannequins 4t replace
 kill @e[tag=intro_prop]
 kill @e[tag=finale_prop]
 

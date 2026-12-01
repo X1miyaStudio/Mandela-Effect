@@ -18,24 +18,24 @@ scoreboard players operation #phase_max_sec mandela_state = #timer_sec mandela_s
 clear @a minecraft:spyglass
 execute as @a run function mandela:level/give_scanner
 
-# Spawn 3D Ready Terminal at (cx - 1.7, 129.0, arrival_z - 0.8) = ~-2.2 ~ ~-0.8 from room arrival
+# Spawn 3D Ready Terminal in open floor space (+0.8 Z forward, clear of all walls/ledges!)
 kill @e[tag=room_mem_ent]
-execute if score #active_level mandela_state matches 0 positioned 428.3 129.0 -526.3 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 0 positioned 428.5 129.0 -525.5 run function mandela:level/spawn_ready_terminal
 
-execute if score #active_level mandela_state matches 1 positioned 428.3 129.0 -440.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 2 positioned 462.3 129.0 -440.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 3 positioned 496.3 129.0 -440.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 4 positioned 530.3 129.0 -440.3 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 1 positioned 428.5 129.0 -439.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 2 positioned 462.5 129.0 -439.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 3 positioned 496.5 129.0 -439.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 4 positioned 530.5 129.0 -439.5 run function mandela:level/spawn_ready_terminal
 
-execute if score #active_level mandela_state matches 5 positioned 428.3 129.0 -402.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 6 positioned 462.3 129.0 -402.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 7 positioned 496.3 129.0 -402.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 8 positioned 530.3 129.0 -402.3 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 5 positioned 428.5 129.0 -401.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 6 positioned 462.5 129.0 -401.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 7 positioned 496.5 129.0 -401.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 8 positioned 530.5 129.0 -401.5 run function mandela:level/spawn_ready_terminal
 
-execute if score #active_level mandela_state matches 9 positioned 428.3 129.0 -364.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 10 positioned 462.3 129.0 -364.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 11 positioned 496.3 129.0 -364.3 run function mandela:level/spawn_ready_terminal
-execute if score #active_level mandela_state matches 12 positioned 530.3 129.0 -364.3 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 9 positioned 428.5 129.0 -363.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 10 positioned 462.5 129.0 -363.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 11 positioned 496.5 129.0 -363.5 run function mandela:level/spawn_ready_terminal
+execute if score #active_level mandela_state matches 12 positioned 530.5 129.0 -363.5 run function mandela:level/spawn_ready_terminal
 
 function mandela:level/update_actionbar
 execute at @a run playsound minecraft:block.beacon.activate master @a ~ ~ ~ 0.8 1.2

@@ -1,10 +1,15 @@
 # ==============================================================================
-# Mandela Effect V2.0 — Opening Cutscene (Finish & Handover)
+# Mandela Effect V2.0 — Opening Cutscene (Finish & Seamless Handover)
 # ==============================================================================
 scoreboard players set #intro_timer mandela_state 0
 tag @a remove in_cutscene
 
-tp @e[type=minecraft:mannequin,tag=intro_hero] ~ -200 ~
+# Safe delayed underground mannequin disposal (ZERO red death animation even when skipping!)
+execute as @e[type=minecraft:mannequin,tag=intro_hero] run tp @s 500.5 -200.0 -511.5
+tag @e[type=minecraft:mannequin,tag=intro_hero] add discard_mannequin
+tag @e[type=minecraft:mannequin,tag=intro_hero] remove intro_hero
+schedule function mandela:admin/dispose_mannequins 4t replace
+
 kill @e[tag=intro_prop]
 
 execute as @a run spectate

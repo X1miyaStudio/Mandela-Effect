@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "count": 1,
+      "components": {
+        "minecraft:profile": {
+          "id": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmQ3YzgxZjlkMzU2ZDIzOTAzMTA0YWFiYzE4NjkzZTI0MjEzMDU2YWE1ZTJhNmY1ODJjOTU4MDcxZWU5NTU4OCJ9fX0="
+            }
+          ]
+        }
+      }
+    },
+    "title": {
+      "text": "Ресурспак · VisualLab",
+      "color": "aqua",
+      "bold": true
+    },
+    "description": {
+      "text": "Нативный ресурспак 1.21.11: 12 3D-моделей, HUD-прицел и 7 OGG-звуков",
+      "color": "gray"
+    },
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "auto": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "parent": "globe:x1miyastudio"
+}

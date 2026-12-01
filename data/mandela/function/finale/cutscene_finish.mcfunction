@@ -1,17 +1,22 @@
 # ==============================================================================
-# Mandela Effect V2.0 — Finale Cutscene Finish & Free Exploration of Pantheon
+# Mandela Effect V2.0 — Finale Cutscene Finish & Seamless Handover in Pantheon
 # ==============================================================================
 scoreboard players set #finale_timer mandela_state 0
 scoreboard players set #phase mandela_state 0
 tag @a remove in_cutscene
 
-tp @e[type=minecraft:mannequin,tag=finale_hero] ~ -200 ~
+# Safe delayed underground mannequin disposal (ZERO red death animation even when skipping!)
+execute as @e[type=minecraft:mannequin,tag=finale_hero] run tp @s 650.5 -200.0 -511.5
+tag @e[type=minecraft:mannequin,tag=finale_hero] add discard_mannequin
+tag @e[type=minecraft:mannequin,tag=finale_hero] remove finale_hero
+schedule function mandela:admin/dispose_mannequins 4t replace
+
 kill @e[tag=finale_prop]
 
 execute as @a run spectate
 gamemode adventure @a[gamemode=spectator]
 effect clear @a minecraft:darkness
-tp @a 650.5 141.0 -509.5 180 0
+tp @a 650.5 166.0 -511.5 180 0
 
 function mandela:lobby/refresh_hub_displays
 execute at @a run playsound minecraft:entity.firework_rocket.twinkle master @a ~ ~ ~ 0.8 1.0

@@ -1,25 +1,28 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:ender_eye",
-      "count": 1
+      "id": "minecraft:paper",
+      "count": 1,
+      "components": {
+        "minecraft:item_model": "mandela:chrono_eye"
+      }
     },
     "title": {
-      "text": "Версия V2.0 · 1.21.11",
-      "color": "#C084FC",
+      "text": "Ремастер V2.0",
+      "color": "light_purple",
       "bold": true
     },
     "description": {
-      "text": "12 комнат (78 сценариев), 3D-интерфейс, Reveal-разбор и RU+EN",
-      "color": "#A1A1AA"
+      "text": "Minecraft 1.21.11 · 12 комнат · 78 сценариев · 3D-РП · RU+EN",
+      "color": "gray"
     },
-    "frame": "goal",
+    "frame": "challenge",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": false
   },
   "criteria": {
-    "req": {
+    "auto": {
       "trigger": "minecraft:tick"
     }
   },

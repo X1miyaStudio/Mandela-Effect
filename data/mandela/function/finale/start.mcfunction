@@ -1,5 +1,5 @@
 # ==============================================================================
-# Mandela Effect V2.0 — Grand Finale Start (Celestial Pantheon + 3rd-Person Cutscene)
+# Mandela Effect V2.0 — Grand Finale Start (Elevated Pantheon 650, 165, -520 + Cutscene)
 # ==============================================================================
 schedule clear mandela:level/reveal_end
 schedule clear mandela:level/spooky_1
@@ -14,14 +14,20 @@ scoreboard players set #finale_timer mandela_state 1
 kill @e[tag=room_mem_ent]
 kill @e[tag=room_anom_ent]
 kill @e[tag=room_reveal_ent]
-tp @e[type=minecraft:mannequin,tag=finale_hero] ~ -200 ~
+
+# Safely dispose any leftover finale mannequin underground (4t delayed kill)
+execute as @e[type=minecraft:mannequin,tag=finale_hero] run tp @s 650.5 -200.0 -511.5
+tag @e[type=minecraft:mannequin,tag=finale_hero] add discard_mannequin
+tag @e[type=minecraft:mannequin,tag=finale_hero] remove finale_hero
+schedule function mandela:admin/dispose_mannequins 4t replace
 kill @e[tag=finale_prop]
+
 clear @a minecraft:spyglass
 title @a actionbar ""
 bossbar set mandela:progress visible false
 
-# Ensure the isolated Celestial Pantheon Final Lobby is built
-execute unless score #v2_pantheon_built mandela_state matches 1 run function mandela:finale/build_pantheon_step1
+# Ensure the Elevated Celestial Pantheon Final Lobby + Sky-Islands Vista is built
+execute unless score #v2_pantheon_v2_built mandela_state matches 1 run function mandela:finale/build_pantheon_step1
 
 # Reset all 12 room interiors cleanly
 function mandela:anomalies/reset_1

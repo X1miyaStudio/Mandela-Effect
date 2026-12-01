@@ -4,8 +4,11 @@
 scoreboard players set #btn_cd mandela_state 15
 scoreboard players set #intro_timer mandela_state 1
 
-# Clean any leftover intro entities safely (tp mannequins to Y=-200 before kill!)
-tp @e[type=minecraft:mannequin,tag=intro_hero] ~ -200 ~
+# Safely dispose any leftover intro mannequin underground (4t delayed kill -> ZERO death animation!)
+execute as @e[type=minecraft:mannequin,tag=intro_hero] run tp @s 500.5 -200.0 -511.5
+tag @e[type=minecraft:mannequin,tag=intro_hero] add discard_mannequin
+tag @e[type=minecraft:mannequin,tag=intro_hero] remove intro_hero
+schedule function mandela:admin/dispose_mannequins 4t replace
 kill @e[tag=intro_prop]
 
 tag @a add in_cutscene
