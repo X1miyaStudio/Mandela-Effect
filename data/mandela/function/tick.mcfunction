@@ -9,9 +9,17 @@ scoreboard players enable @a skip
 # New-player join handling (LAN / Aternos no-OP safe)
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set #new_join_flag mandela_state 1
 execute as @a unless score @s mandela_join matches 1 run gamemode adventure @s[team=!X1miyaStudio]
+execute as @a unless score @s mandela_join matches 1 run clear @s
+execute as @a unless score @s mandela_join matches 1 run effect clear @s
+execute as @a unless score @s mandela_join matches 1 run xp set @s 0 levels
 execute as @a unless score @s mandela_join matches 1 run spawnpoint @s 500 129 -512 180 0
 execute as @a unless score @s mandela_join matches 1 run tp @s 500.5 129.0 -511.5 180 0
+execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:root
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:entered_lobby
+execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:root
+execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:x1miyastudio
+execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:authors
+execute as @a unless score @s mandela_join matches 1 run advancement grant @s only globe:version_v2
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set @s mandela_join 1
 execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run function mandela:intro/start
 execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run scoreboard players set #intro_played mandela_state 1
@@ -46,5 +54,5 @@ execute as @a[team=X1miyaStudio] run attribute @s minecraft:block_interaction_ra
 execute as @a[team=X1miyaStudio] run attribute @s minecraft:block_break_speed base set 1.0
 execute as @a[team=X1miyaStudio] run attribute @s minecraft:entity_interaction_range base set 3.0
 
-# Legacy house portal & void safety bounds
-function mandela:world/check_legacy
+# Void safety net -> return to Start Lobby if below Y=100
+execute as @a[y=-64,dy=164,gamemode=!spectator,gamemode=!creative,team=!X1miyaStudio] run function mandela:lobby/back_to_start

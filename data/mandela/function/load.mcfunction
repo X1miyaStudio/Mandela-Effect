@@ -22,4 +22,3 @@ bossbar set mandela:progress players @a
 function mandela:admin/gamerules
 
 execute unless score #initialized mandela_state matches 1 run function mandela:init_defaults
-execute unless score #v2_rp_built mandela_state matches 1 run function mandela:prepare_release

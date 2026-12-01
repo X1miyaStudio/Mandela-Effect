@@ -50,14 +50,14 @@
 
 ### 🚀 Installation & Commands
 
-1. Extract the world into `.minecraft/saves/` (the bundled `resources.zip` inside the world folder loads the V2.0 Resource Pack automatically — or place the `resourcepack/` folder / ZIP into `.minecraft/resourcepacks/` and the datapack into `saves/Mandela Effect/datapacks/mandela`).
-2. Launch **Minecraft Java 1.21.11** (no OptiFine needed) and run `/reload` — the V2.0 complex, 3D RP consoles, and zero-drop protection build and sync automatically on first load.
+1. Extract the world folder (`Mandela Effect V2.0`) into `.minecraft/saves/` — the bundled `resources.zip` inside loads the V2.0 Resource Pack automatically (for multiplayer servers, distribute `Mandela Effect V2.0 [RP].zip` to players or set `resource-pack=` in `server.properties`).
+2. Launch **Minecraft Java 1.21.11** (no OptiFine needed) and open the world — the datapack initializes a clean run, 3D RP consoles, and 4-layer zero-drop protection automatically.
 3. Useful commands:
    * `/trigger lobby` — return to the Memory Center (Start Lobby)
    * `/trigger stats` — view run statistics & records
    * `/trigger rate` — rate the map (`1★–5★`)
+   * `/trigger skip` — skip the opening camera intro
    * `/function mandela:reset` — reset run progress
-   * `/function mandela:prepare_release` — rebuild all halls/rooms and prepare world for release
 
 ---
 

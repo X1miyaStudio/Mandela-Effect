@@ -20,7 +20,7 @@ title @a clear
 title @a actionbar ""
 
 function mandela:anomalies/reset_tutorial
-function mandela:build/mannequins
+function mandela:tutorial/spawn_mentor
 
 tp @a 500.5 129.0 -511.5 180 0
 function mandela:lobby/refresh_hub_displays

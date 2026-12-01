@@ -17,7 +17,7 @@ kill @e[tag=room_reveal_ent]
 clear @a minecraft:spyglass
 
 function mandela:anomalies/reset_tutorial
-function mandela:build/mannequins
+function mandela:tutorial/spawn_mentor
 function mandela:lobby/refresh_hub_displays
 
 tp @a 430.5 129.0 -525.5 0 0
