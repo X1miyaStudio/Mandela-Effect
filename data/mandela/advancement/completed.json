@@ -10,7 +10,7 @@
       "bold": true
     },
     "description": {
-      "text": "Пройдите все 5 уровней карты «Эффект Манделы»",
+      "text": "Пройдите все 12 комнат карты «Эффект Манделы V2.0»",
       "color": "#A1A1AA"
     },
     "frame": "goal",
@@ -23,5 +23,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "mandela:first_win"
+  "parent": "mandela:act3_clear"
 }

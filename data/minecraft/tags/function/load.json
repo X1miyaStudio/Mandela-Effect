@@ -1,6 +1,5 @@
 {
   "values": [
-    "mandela:load",
-    "cam:init"
+    "mandela:load"
   ]
 }

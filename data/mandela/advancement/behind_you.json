@@ -5,12 +5,12 @@
       "count": 1
     },
     "title": {
-      "text": "Behind you!",
+      "text": "Шёпот Ядра",
       "color": "#C084FC",
       "bold": true
     },
     "description": {
-      "text": "Переживите мистическое послание на 5-м уровне",
+      "text": "Переживите мистическое вторжение в 12-й комнате Ядра",
       "color": "#A1A1AA"
     },
     "frame": "goal",
@@ -23,5 +23,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "mandela:first_win"
+  "parent": "mandela:act2_clear"
 }

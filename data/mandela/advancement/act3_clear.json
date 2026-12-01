@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_eye",
+      "count": 1
+    },
+    "title": {
+      "text": "Акт III пройден",
+      "color": "#C084FC",
+      "bold": true
+    },
+    "description": {
+      "text": "Пройдите все 4 комнаты третьего акта (Сектор 08 — Ядро)",
+      "color": "#A1A1AA"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:act2_clear"
+}

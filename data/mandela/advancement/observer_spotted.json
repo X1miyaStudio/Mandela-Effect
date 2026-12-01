@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:tinted_glass",
+      "count": 1
+    },
+    "title": {
+      "text": "Кто за стеклом?",
+      "color": "#F87171",
+      "bold": true
+    },
+    "description": {
+      "text": "Обнаружьте силуэт Наблюдателя в рубке Ядра Манделы",
+      "color": "#A1A1AA"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "mandela:act2_clear"
+}

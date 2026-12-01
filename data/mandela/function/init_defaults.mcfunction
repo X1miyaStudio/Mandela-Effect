@@ -1,14 +1,37 @@
 scoreboard players set #initialized mandela_state 1
-scoreboard players set #lang mandela_state 0
+execute unless score #keep_prefs mandela_state matches 1 run scoreboard players set #lang mandela_state 0
+execute unless score #keep_prefs mandela_state matches 1 run scoreboard players set #intro_played mandela_state 0
+execute unless score #keep_prefs mandela_state matches 1 run scoreboard players set #endless_best mandela_state 0
+
 scoreboard players set #mode mandela_state 0
 scoreboard players set #lives mandela_state 3
 scoreboard players set #tutorial_done mandela_state 0
 scoreboard players set #active_level mandela_state 0
+scoreboard players set #req_level mandela_state 0
+scoreboard players set #picked_zone mandela_state 0
 scoreboard players set #phase mandela_state 0
+scoreboard players set #reveal_dest mandela_state 0
 scoreboard players set #timer_ticks mandela_state 0
 scoreboard players set #timer_sec mandela_state 0
-scoreboard players set #phase_max_sec mandela_state 25
+scoreboard players set #phase_max_sec mandela_state 35
 scoreboard players set #anomaly_id mandela_state 0
+
+# Anti-repeat memory per room (0 = Tutorial, 1..12 = Rooms)
+scoreboard players set #last_anom_0 mandela_state 0
+scoreboard players set #last_anom_1 mandela_state 0
+scoreboard players set #last_anom_2 mandela_state 0
+scoreboard players set #last_anom_3 mandela_state 0
+scoreboard players set #last_anom_4 mandela_state 0
+scoreboard players set #last_anom_5 mandela_state 0
+scoreboard players set #last_anom_6 mandela_state 0
+scoreboard players set #last_anom_7 mandela_state 0
+scoreboard players set #last_anom_8 mandela_state 0
+scoreboard players set #last_anom_9 mandela_state 0
+scoreboard players set #last_anom_10 mandela_state 0
+scoreboard players set #last_anom_11 mandela_state 0
+scoreboard players set #last_anom_12 mandela_state 0
+
+# Room completion & Act progression flags
 scoreboard players set #levels_done mandela_state 0
 scoreboard players set #level1_done mandela_state 0
 scoreboard players set #level2_done mandela_state 0
@@ -22,8 +45,17 @@ scoreboard players set #level9_done mandela_state 0
 scoreboard players set #level10_done mandela_state 0
 scoreboard players set #level11_done mandela_state 0
 scoreboard players set #level12_done mandela_state 0
+scoreboard players set #act1_done_cnt mandela_state 0
+scoreboard players set #act2_done_cnt mandela_state 0
+scoreboard players set #act3_done_cnt mandela_state 0
+scoreboard players set #act1_done mandela_state 0
+scoreboard players set #act2_done mandela_state 0
+scoreboard players set #act3_done mandela_state 0
+scoreboard players set #act2_unlocked mandela_state 0
+scoreboard players set #act3_unlocked mandela_state 0
+
+# Endless & Run stats
 scoreboard players set #endless_score mandela_state 0
-scoreboard players set #endless_best mandela_state 0
 scoreboard players set #endless_last mandela_state 0
 scoreboard players set #btn_cd mandela_state 0
 scoreboard players set #spooky_stage mandela_state 0

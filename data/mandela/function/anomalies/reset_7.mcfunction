@@ -1,11 +1,35 @@
-# Reset Room 7 (490, -396)
-kill @e[tag=room_anom_ent,x=483,y=127,z=-403,dx=15,dy=12,dz=15]
-fill 484 129 -397 484 131 -395 chiseled_bookshelf[facing=east]
-setblock 485 129 -396 lantern[hanging=false]
-setblock 490 129 -390 chiseled_sandstone
-setblock 490 130 -390 decorated_pot
-setblock 489 129 -390 gold_block
-setblock 491 129 -390 gold_block
-setblock 495 129 -397 lodestone
-setblock 495 129 -396 lectern[facing=west]
-setblock 495 129 -395 respawn_anchor[charges=0]
+# ==============================================================================
+# Reset Room 7: 07 · Запечатанный Архив / The Sealed Archive (cx=498, cz=-396)
+# ==============================================================================
+kill @e[tag=room_ent_7]
+kill @e[tag=room_anom_ent,x=489,y=125,z=-406,dx=19,dy=15,dz=20]
+kill @e[tag=room_reveal_ent,x=489,y=125,z=-406,dx=19,dy=15,dz=20]
+
+# --- Zone 1: West Scroll Stacks & Rolling Ladder (X=492..493, Z=-397..-394) ---
+fill 492 129 -397 492 132 -394 minecraft:bookshelf
+setblock 492 130 -396 minecraft:chiseled_bookshelf[facing=east,slot_0_occupied=true,slot_1_occupied=false,slot_2_occupied=true,slot_3_occupied=false,slot_4_occupied=true,slot_5_occupied=true]
+setblock 492 131 -396 minecraft:chiseled_bookshelf[facing=east,slot_0_occupied=true,slot_1_occupied=true,slot_2_occupied=false,slot_3_occupied=true,slot_4_occupied=false,slot_5_occupied=false]
+fill 493 129 -395 493 132 -395 minecraft:ladder[facing=east,waterlogged=false]
+
+# --- Zone 2: Central Archaeological Relic Pedestal (X=498, Z=-395) ---
+setblock 498 129 -395 minecraft:chiseled_sandstone
+setblock 498 130 -395 minecraft:decorated_pot[facing=north,waterlogged=false]
+summon minecraft:item_display 498.5 131.45 -394.5 {Tags:["room_base_ent","room_ent_7","r7_relic"],billboard:"vertical",brightness:{block:15,sky:15},item:{id:"minecraft:brush",count:1},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.65f,0.65f,0.65f],translation:[0.0f,0.0f,0.0f]}}
+
+# --- Zone 3: South Sun-Relief Shrine (X=497..499, Z=-390) ---
+fill 497 129 -390 499 129 -390 minecraft:cut_sandstone
+setblock 498 130 -390 minecraft:chiseled_sandstone
+setblock 498 131 -390 minecraft:gold_block
+setblock 497 130 -390 minecraft:lantern[hanging=false]
+setblock 499 130 -390 minecraft:lantern[hanging=false]
+setblock 498 132 -390 minecraft:yellow_wall_banner[facing=north]
+
+# --- Zone 4: East Scribe's Lectern & Candle Desk (X=503..504, Z=-395..-394) ---
+setblock 503 129 -395 minecraft:lectern[facing=west,has_book=true]
+setblock 504 129 -394 minecraft:dark_oak_stairs[facing=east,half=top]
+setblock 504 130 -394 minecraft:yellow_candle[candles=3,lit=true]
+
+# --- Zone 5: NE Cartographer's Lodestone Shrine (X=503..504, Z=-400) ---
+setblock 503 129 -400 minecraft:lodestone
+setblock 504 129 -400 minecraft:cartography_table
+summon minecraft:item_display 503.5 130.4 -399.5 {Tags:["room_base_ent","room_ent_7","r7_compass"],billboard:"vertical",brightness:{block:15,sky:15},item:{id:"minecraft:compass",count:1},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.58f,0.58f,0.58f],translation:[0.0f,0.0f,0.0f]}}

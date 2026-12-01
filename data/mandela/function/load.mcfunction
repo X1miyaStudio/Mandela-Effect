@@ -1,21 +1,23 @@
 # =====================================================================
-# Mandela Effect V2.0 (1.21.11) — X1miyaStudio Standard
+# Mandela Effect V2.0 (1.21.11) — X1miyaStudio DevCore Engine
 # =====================================================================
 team add X1miyaStudio
 
 scoreboard objectives add mandela_state dummy
+scoreboard objectives add mandela_join dummy
 scoreboard objectives add mandela_ui trigger
 scoreboard objectives add stats trigger
 scoreboard objectives add rate trigger
 scoreboard objectives add lobby trigger
+scoreboard objectives add skip trigger
 scoreboard objectives add levels_completed dummy
 
 # Progress bossbar
-bossbar add mandela:progress {"text":"✦ Эффект Манделы V2.0 · Прогресс ✦","color":"#C084FC","bold":true}
+bossbar add mandela:progress {"text":"✦ Эффект Манделы V2.0 · Прогресс комнат ✦","color":"#C084FC","bold":true}
 bossbar set mandela:progress max 12
 bossbar set mandela:progress color purple
 bossbar set mandela:progress style notched_12
 bossbar set mandela:progress players @a
 
 execute unless score #initialized mandela_state matches 1 run function mandela:init_defaults
-execute unless score #v2_world_built mandela_state matches 1 run function mandela:prepare_release
+execute unless score #v2_carbon_built mandela_state matches 1 run function mandela:prepare_release

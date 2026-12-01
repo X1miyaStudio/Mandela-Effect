@@ -1,28 +1,61 @@
 schedule clear mandela:tutorial/step_2
 schedule clear mandela:tutorial/step_3
 schedule clear mandela:tutorial/step_4
+schedule clear mandela:tutorial/practice_start
+schedule clear mandela:tutorial/finish
+schedule clear mandela:finale/start
 schedule clear mandela:finale/step_2
 schedule clear mandela:finale/step_3
 schedule clear mandela:finale/step_4
 schedule clear mandela:finale/step_5
 schedule clear mandela:finale/step_6
+schedule clear mandela:level/shift_fx_1
+schedule clear mandela:level/shift_fx_2
+schedule clear mandela:level/begin_answer
+schedule clear mandela:level/reveal_end
+schedule clear mandela:level/endless_next
 schedule clear mandela:level/spooky_1
 schedule clear mandela:level/spooky_2
 schedule clear mandela:level/spooky_3
-schedule clear mandela:level/endless_next
 
+kill @e[tag=room_mem_ent]
+kill @e[tag=room_anom_ent]
+kill @e[tag=room_reveal_ent]
+kill @e[type=minecraft:item]
+
+scoreboard players set #keep_prefs mandela_state 1
 function mandela:init_defaults
+scoreboard players set #keep_prefs mandela_state 0
+
+function mandela:anomalies/reset_tutorial
+function mandela:anomalies/reset_1
+function mandela:anomalies/reset_2
+function mandela:anomalies/reset_3
+function mandela:anomalies/reset_4
+function mandela:anomalies/reset_5
+function mandela:anomalies/reset_6
+function mandela:anomalies/reset_7
+function mandela:anomalies/reset_8
+function mandela:anomalies/reset_9
+function mandela:anomalies/reset_10
+function mandela:anomalies/reset_11
+function mandela:anomalies/reset_12
+
 execute as @a run spectate
+gamemode adventure @a[gamemode=spectator]
+gamemode adventure @a[team=!X1miyaStudio]
 xp set @a 0 levels
 clear @a
 effect clear @a
 title @a clear
 title @a actionbar ""
-kill @e[type=minecraft:item]
-gamemode adventure @a[team=!X1miyaStudio]
-tp @a 500.5 129.0 -519.5 0 0
+
+setworldspawn 500 129 -512 180
+spawnpoint @a 500 129 -512 180
+tp @a 500.5 129.0 -511.5 180 0
+
 advancement grant @a only mandela:entered_lobby
 function mandela:lobby/refresh_hub_displays
 
-execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Карта сброшена к началу. Добро пожаловать в Эффект Манделы V2.0!","color":"#E4E4E7"}]
-execute if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Map reset to Start Lobby. Welcome to Mandela Effect V2.0!","color":"#E4E4E7"}]
+execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Прогресс сброшен. Добро пожаловать в Стартовое Лобби «Эффекта Манделы V2.0»!","color":"#E4E4E7"}]
+execute if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ X1miyaStudio] ","color":"#00FF88","bold":true},{"text":"Progress reset. Welcome to the Start Lobby of Mandela Effect V2.0!","color":"#E4E4E7"}]

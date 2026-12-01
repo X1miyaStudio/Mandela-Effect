@@ -1,16 +1,16 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:spyglass",
+      "id": "minecraft:compass",
       "count": 1
     },
     "title": {
-      "text": "Орлиный глаз",
+      "text": "Первая улика",
       "color": "#4ADE80",
       "bold": true
     },
     "description": {
-      "text": "Правильно определите изменение на уровне",
+      "text": "Правильно определите свою первую аномалию",
       "color": "#A1A1AA"
     },
     "frame": "task",

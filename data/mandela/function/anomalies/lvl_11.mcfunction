@@ -1,21 +1,30 @@
-# Level 11 Anomalies: Скалк-святилище Эха / Sculk Echo Shrine (cx=490, cz=-362)
+# ==============================================================================
+# Apply Psychological Mandela Anomaly — Room 11 (Inverted Shrine)
+# ==============================================================================
 
-# Anomaly 1: West Shrieker Pedestal (shrieker -> sculk_catalyst, soul_lanterns -> warm lanterns)
-execute if score #anomaly_id mandela_state matches 1 run setblock 485 130 -360 minecraft:sculk_catalyst[bloom=true]
-execute if score #anomaly_id mandela_state matches 1 run setblock 485 130 -361 minecraft:lantern
-execute if score #anomaly_id mandela_state matches 1 run setblock 485 130 -359 minecraft:lantern
+# Zone 1: West Inverted Study — chiseled shelf slots invert, warm lantern turns soul-blue, amethyst becomes dripstone
+execute if score #anomaly_id mandela_state matches 1 run setblock 492 136 -357 minecraft:chiseled_bookshelf[facing=east,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=true,slot_3_occupied=true,slot_4_occupied=false,slot_5_occupied=true]
+execute if score #anomaly_id mandela_state matches 1 run setblock 493 135 -357 minecraft:soul_lantern[hanging=true]
+execute if score #anomaly_id mandela_state matches 1 run setblock 492 135 -358 minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]
 
-# Anomaly 2: Center Amethyst Echo Resonator (sculk_sensor -> calibrated_sculk_sensor, amethyst -> emerald_block, clusters removed)
-execute if score #anomaly_id mandela_state matches 2 run setblock 490 130 -359 minecraft:calibrated_sculk_sensor
-execute if score #anomaly_id mandela_state matches 2 run setblock 489 129 -359 minecraft:emerald_block
-execute if score #anomaly_id mandela_state matches 2 run setblock 491 129 -359 minecraft:emerald_block
-execute if score #anomaly_id mandela_state matches 2 run setblock 489 130 -359 minecraft:air
-execute if score #anomaly_id mandela_state matches 2 run setblock 491 130 -359 minecraft:air
+# Zone 2: NW Levitating Crystal Spire — floating amethyst corrupts into crying_obsidian & ceiling cluster vanishes
+execute if score #anomaly_id mandela_state matches 2 run setblock 494 134 -361 minecraft:air
+execute if score #anomaly_id mandela_state matches 2 run data modify entity @e[type=minecraft:block_display,tag=r11_float_gem,limit=1] block_state set value {Name:"minecraft:crying_obsidian"}
 
-# Anomaly 3: East Sculk Wall Mural (cyan_stained_glass -> red_stained_glass, sea_lantern -> shroomlight, soul_torch -> redstone_torch)
-execute if score #anomaly_id mandela_state matches 3 run setblock 496 131 -360 minecraft:shroomlight
-execute if score #anomaly_id mandela_state matches 3 run setblock 495 131 -360 minecraft:red_stained_glass
-execute if score #anomaly_id mandela_state matches 3 run setblock 495 131 -362 minecraft:redstone_torch
-execute if score #anomaly_id mandela_state matches 3 run setblock 495 131 -358 minecraft:redstone_torch
+# Zone 3: Center Inverted Chandelier — froglight becomes charged respawn_anchor, clusters vanish & floor rune turns crimson
+execute if score #anomaly_id mandela_state matches 3 run setblock 498 136 -357 minecraft:respawn_anchor[charges=4]
+execute if score #anomaly_id mandela_state matches 3 run setblock 497 135 -357 minecraft:air
+execute if score #anomaly_id mandela_state matches 3 run setblock 499 135 -357 minecraft:air
+execute if score #anomaly_id mandela_state matches 3 run setblock 498 128 -357 minecraft:red_stained_glass
 
-# Anomaly 4: No Changes
+# Zone 4: NE Gravity Hourglass — ceiling bell vanishes and drops onto the floor pillar, end_rod flips
+execute if score #anomaly_id mandela_state matches 4 run setblock 502 134 -361 minecraft:air
+execute if score #anomaly_id mandela_state matches 4 run setblock 502 130 -361 minecraft:bell[attachment=floor,facing=south]
+
+# Zone 5: East Inverted Reliquary — ender_chest turns to crying_obsidian, rods turn to soul lanterns & banner turns black
+execute if score #anomaly_id mandela_state matches 5 run setblock 504 136 -357 minecraft:crying_obsidian
+execute if score #anomaly_id mandela_state matches 5 run setblock 504 135 -358 minecraft:soul_lantern[hanging=true]
+execute if score #anomaly_id mandela_state matches 5 run setblock 504 135 -356 minecraft:soul_lantern[hanging=true]
+execute if score #anomaly_id mandela_state matches 5 run setblock 505 134 -357 minecraft:black_wall_banner[facing=west]
+
+# Zone 6: True Mandela Effect (No Changes)

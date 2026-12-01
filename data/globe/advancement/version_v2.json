@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:amethyst_shard",
+      "id": "minecraft:ender_eye",
       "count": 1
     },
     "title": {
@@ -10,7 +10,7 @@
       "bold": true
     },
     "description": {
-      "text": "Полная миграция 504 КБ в датапак и ремастер UI/HUD",
+      "text": "12 комнат (78 сценариев), 3D-интерфейс, Reveal-разбор и RU+EN",
       "color": "#A1A1AA"
     },
     "frame": "goal",

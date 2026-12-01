@@ -5,15 +5,15 @@
       "count": 1
     },
     "title": {
-      "text": "Фотографическая память",
+      "text": "Сквозь таймлайны",
       "color": "#38BDF8",
       "bold": true
     },
     "description": {
-      "text": "Ускорьте таймер запоминания до 5 секунд",
+      "text": "Пройдите все 12 комнат быстрее чем за 6 минут",
       "color": "#A1A1AA"
     },
-    "frame": "task",
+    "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
     "hidden": false
@@ -23,5 +23,5 @@
       "trigger": "minecraft:impossible"
     }
   },
-  "parent": "mandela:tutorial_done"
+  "parent": "mandela:completed"
 }

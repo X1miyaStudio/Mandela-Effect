@@ -1,25 +1,40 @@
+bossbar set mandela:progress players @a
+
 scoreboard players enable @a mandela_ui
 scoreboard players enable @a stats
 scoreboard players enable @a rate
 scoreboard players enable @a lobby
+scoreboard players enable @a skip
 
+# New-player join handling (LAN / Aternos no-OP safe)
+execute as @a unless score @s mandela_join matches 1 run scoreboard players set #new_join_flag mandela_state 1
+execute as @a unless score @s mandela_join matches 1 run gamemode adventure @s[team=!X1miyaStudio]
+execute as @a unless score @s mandela_join matches 1 run spawnpoint @s 500 129 -512 180
+execute as @a unless score @s mandela_join matches 1 run tp @s 500.5 129.0 -511.5 180 0
+execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:entered_lobby
+execute as @a unless score @s mandela_join matches 1 run scoreboard players set @s mandela_join 1
+execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run function mandela:intro/start
+execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run scoreboard players set #intro_played mandela_state 1
+scoreboard players set #new_join_flag mandela_state 0
+
+# Cooldown & Run stopwatch
 execute if score #btn_cd mandela_state matches 1.. run scoreboard players remove #btn_cd mandela_state 1
 execute if score #run_active mandela_state matches 1 run scoreboard players add #run_ticks mandela_state 1
 
-# Triggers
+# Triggers (/trigger skip maps directly to mandela_ui = 7 -> intro/finish)
+execute as @a[scores={skip=1..}] run scoreboard players set @s mandela_ui 7
+execute as @a[scores={skip=1..}] run scoreboard players set @s skip 0
 execute as @a[scores={mandela_ui=1..}] run function mandela:ui/handle_trigger
 execute as @a[scores={stats=1..}] run function mandela:ui/show_stats
 execute as @a[scores={rate=1..}] run function mandela:ui/handle_rate
 execute as @a[scores={lobby=1..}] run function mandela:lobby/back_to_start
 
-# Active level countdown & live actionbar HUD
-execute if score #phase mandela_state matches 1..2 run function mandela:level/timer_tick
+# Active level countdown & live actionbar HUD (Phase 1 = Memorize, Phase 3 = Answer)
+execute if score #phase mandela_state matches 1 run function mandela:level/timer_tick
+execute if score #phase mandela_state matches 3 run function mandela:level/timer_tick
 
-# Scanner detection during Answer phase
-execute if score #phase mandela_state matches 2 if entity @a[nbt={SelectedItem:{id:"minecraft:spyglass"}}] run scoreboard players set #scanner_used mandela_state 1
-
-# 3D Interaction entity polling
+# 3D Interaction entity polling (Spyglass-safe RMB + LMB)
 function mandela:ui/handle_interactions
 
-# Legacy house portal & safety bounds
+# Legacy house portal & void safety bounds
 function mandela:world/check_legacy

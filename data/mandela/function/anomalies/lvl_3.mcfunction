@@ -1,13 +1,32 @@
-# Apply anomaly for Room 3 (#anomaly_id mandela_state: 1..3, 4=no change)
-execute if score #anomaly_id mandela_state matches 1 run setblock 484 129 -430 blast_furnace[facing=east,lit=true]
-execute if score #anomaly_id mandela_state matches 1 run setblock 484 130 -430 gold_block
-execute if score #anomaly_id mandela_state matches 1 run setblock 485 129 -430 damaged_anvil[facing=north]
-execute if score #anomaly_id mandela_state matches 1 run setblock 484 129 -431 water_cauldron[level=3]
-execute if score #anomaly_id mandela_state matches 2 run kill @e[tag=l3_sword_disp,x=483,y=127,z=-437,dx=15,dy=12,dz=15]
-execute if score #anomaly_id mandela_state matches 2 run setblock 490 130 -424 emerald_block
-execute if score #anomaly_id mandela_state matches 2 run summon minecraft:item_display 490.5 131.5 -424.0 {Tags:["room_anom_ent","l3_sword_disp"],billboard:"vertical",item:{id:"minecraft:golden_sword",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],scale:[1.2f,1.2f,1.2f],translation:[0f,0f,0f]}}
-execute if score #anomaly_id mandela_state matches 3 run fill 495 129 -431 495 129 -429 copper_block
-execute if score #anomaly_id mandela_state matches 3 run setblock 496 130 -431 blue_wall_banner[facing=west]
-execute if score #anomaly_id mandela_state matches 3 run setblock 496 130 -430 cyan_wall_banner[facing=west]
-execute if score #anomaly_id mandela_state matches 3 run setblock 496 130 -429 blue_wall_banner[facing=west]
-# anomaly_id 4 = True Mandela Effect (no changes)
+# =====================================================================
+# Apply Psychological Mandela Anomaly — Room 3 (Collector's Armory)
+# =====================================================================
+
+# Zone 1: Blast furnace extinguishes, molten lava cools to water, anvil cracks, chimney pickaxe turns gold
+execute if score #anomaly_id mandela_state matches 1 run setblock 497 129 -428 minecraft:blast_furnace[facing=north,lit=false]
+execute if score #anomaly_id mandela_state matches 1 run setblock 498 129 -428 minecraft:water_cauldron[level=3]
+execute if score #anomaly_id mandela_state matches 1 run setblock 500 129 -429 minecraft:damaged_anvil[facing=west]
+execute if score #anomaly_id mandela_state matches 1 run data modify entity @e[type=minecraft:item_display,tag=r3_hammer,limit=1] item set value {id:"minecraft:golden_pickaxe",count:1}
+
+# Zone 2: Netherite relic blade turns gold, pedestal gilds, vitrine glass turns crimson
+execute if score #anomaly_id mandela_state matches 2 run setblock 498 129 -434 minecraft:gilded_blackstone
+execute if score #anomaly_id mandela_state matches 2 run setblock 498 130 -434 minecraft:red_stained_glass
+execute if score #anomaly_id mandela_state matches 2 run data modify entity @e[type=minecraft:item_display,tag=r3_relic,limit=1] item set value {id:"minecraft:golden_sword",count:1}
+
+# Zone 3: Knight swaps helmet to wither skull, turns head, draws netherite axe, banners turn black
+execute if score #anomaly_id mandela_state matches 3 run data modify entity @e[type=minecraft:armor_stand,tag=r3_knight,limit=1] equipment.head set value {id:"minecraft:wither_skeleton_skull",count:1}
+execute if score #anomaly_id mandela_state matches 3 run data modify entity @e[type=minecraft:armor_stand,tag=r3_knight,limit=1] equipment.mainhand set value {id:"minecraft:netherite_axe",count:1}
+execute if score #anomaly_id mandela_state matches 3 run data modify entity @e[type=minecraft:armor_stand,tag=r3_knight,limit=1] Pose.Head set value [8.0f,-38.0f,0.0f]
+execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -435 minecraft:black_wall_banner[facing=east]
+execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -434 minecraft:black_wall_banner[facing=east]
+execute if score #anomaly_id mandela_state matches 3 run setblock 491 132 -433 minecraft:black_wall_banner[facing=east]
+
+# Zone 4: Archery target becomes plain hay bale, bow becomes crossbow, lantern turns blue
+execute if score #anomaly_id mandela_state matches 4 run setblock 505 130 -434 minecraft:hay_block[axis=y]
+execute if score #anomaly_id mandela_state matches 4 run setblock 504 130 -436 minecraft:soul_lantern[hanging=false]
+execute if score #anomaly_id mandela_state matches 4 run data modify entity @e[type=minecraft:item_display,tag=r3_bow,limit=1] item set value {id:"minecraft:crossbow",count:1}
+
+# Zone 5: Red candles turn black & extinguish, compass becomes recovery compass, chair reverses
+execute if score #anomaly_id mandela_state matches 5 run setblock 492 130 -438 minecraft:black_candle[candles=3,lit=false]
+execute if score #anomaly_id mandela_state matches 5 run setblock 493 129 -439 minecraft:dark_oak_stairs[facing=east]
+execute if score #anomaly_id mandela_state matches 5 run data modify entity @e[type=minecraft:item_display,tag=r3_compass,limit=1] item set value {id:"minecraft:recovery_compass",count:1}
