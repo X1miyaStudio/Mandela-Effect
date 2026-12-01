@@ -59,7 +59,13 @@ scoreboard players set #endless_score mandela_state 0
 scoreboard players set #endless_last mandela_state 0
 scoreboard players set #btn_cd mandela_state 0
 scoreboard players set #intro_timer mandela_state 0
+scoreboard players set #intro_delay mandela_state -1
 scoreboard players set #finale_timer mandela_state 0
+scoreboard players set #tut_step mandela_state 0
+scoreboard players set #dlg_x1miya mandela_state 0
+scoreboard players set #dlg_galax mandela_state 0
+scoreboard players set #dlg_lor mandela_state 0
+scoreboard players set #dlg_callltan mandela_state 0
 scoreboard players set #spooky_stage mandela_state 0
 scoreboard players set #run_active mandela_state 0
 scoreboard players set #run_ticks mandela_state 0

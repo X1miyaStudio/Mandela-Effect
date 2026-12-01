@@ -72,11 +72,17 @@ execute if score #lang mandela_state matches 1 as @e[tag=holo_btn_stats] run dat
 execute if score #lang mandela_state matches 0 as @e[tag=holo_btn_intro] run data modify entity @s text set value {text:"✦ ИНТРО-КАТСЦЕНА\n",color:"#C084FC",bold:true,extra:[{text:"[ЛКМ / ПКМ] Повторить пролёт",color:"#A1A1AA",bold:false}]}
 execute if score #lang mandela_state matches 1 as @e[tag=holo_btn_intro] run data modify entity @s text set value {text:"✦ CINEMATIC INTRO\n",color:"#C084FC",bold:true,extra:[{text:"[Click] Replay Camera Flyover",color:"#A1A1AA",bold:false}]}
 
-execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_x1miya_start] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Основатель · DevCore",color:"#F4F4F5",bold:false}]}
-execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_x1miya_start] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Founder · DevCore",color:"#F4F4F5",bold:false}]}
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_x1miya_start] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Основатель · DevCore\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_x1miya_start] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Founder · DevCore\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
 
-execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_galax_start] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Архитектор · WorldForge",color:"#F4F4F5",bold:false}]}
-execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_galax_start] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Architect · WorldForge",color:"#F4F4F5",bold:false}]}
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_galax_start] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Архитектор · WorldForge\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_galax_start] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Architect · WorldForge\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
+
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_lor_start] run data modify entity @s text set value {text:"◆ lor_odik\n",color:"#C084FC",bold:true,extra:[{text:"Билдер · Декор\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_lor_start] run data modify entity @s text set value {text:"◆ lor_odik\n",color:"#C084FC",bold:true,extra:[{text:"Builder · Decor\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
+
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_callltan_start] run data modify entity @s text set value {text:"◆ CAlllTAN\n",color:"#00FF88",bold:true,extra:[{text:"Билдер · QA\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_callltan_start] run data modify entity @s text set value {text:"◆ CAlllTAN\n",color:"#00FF88",bold:true,extra:[{text:"Builder · QA\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
 
 # ------------------------------------------------------------------------------
 # 3. Levels Hub ("Галерея Воспоминаний") — Headers, 12 Pedestals & Floor Blocks
@@ -273,14 +279,22 @@ execute if score #lang mandela_state matches 1 if score #level12_done mandela_st
 # ------------------------------------------------------------------------------
 # 4. Tutorial & Finale Hall ("Зал Истинной Памяти") — All 10 Holograms
 # ------------------------------------------------------------------------------
-execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_x1miya_tut] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Наставник обучения",color:"#38BDF8",bold:false}]}
-execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_x1miya_tut] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Tutorial Guide",color:"#38BDF8",bold:false}]}
+execute if score #lang mandela_state matches 0 unless score #tut_step mandela_state matches 4 as @e[tag=holo_npc_x1miya_tut] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Наставник обучения\n",color:"#38BDF8",bold:false},{text:"[ПКМ · Продолжить диалог]",color:"#00FF88",bold:false}]}
+execute if score #lang mandela_state matches 0 if score #tut_step mandela_state matches 4 as @e[tag=holo_npc_x1miya_tut] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Наставник обучения\n",color:"#38BDF8",bold:false},{text:"[ПКМ · Начать практику!]",color:"#00FF88",bold:true}]}
+execute if score #lang mandela_state matches 1 unless score #tut_step mandela_state matches 4 as @e[tag=holo_npc_x1miya_tut] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Tutorial Guide\n",color:"#38BDF8",bold:false},{text:"[RMB · Next Line]",color:"#00FF88",bold:false}]}
+execute if score #lang mandela_state matches 1 if score #tut_step mandela_state matches 4 as @e[tag=holo_npc_x1miya_tut] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Tutorial Guide\n",color:"#38BDF8",bold:false},{text:"[RMB · Start Practice!]",color:"#00FF88",bold:true}]}
 
-execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_x1miya_fin] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Основатель · DevCore",color:"#F4F4F5",bold:false}]}
-execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_x1miya_fin] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Founder · DevCore",color:"#F4F4F5",bold:false}]}
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_x1miya_fin] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Основатель · DevCore\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_x1miya_fin] run data modify entity @s text set value {text:"★ X1miya\n",color:"#FFD700",bold:true,extra:[{text:"Founder · DevCore\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
 
-execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_galax_fin] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Архитектор · WorldForge",color:"#F4F4F5",bold:false}]}
-execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_galax_fin] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Architect · WorldForge",color:"#F4F4F5",bold:false}]}
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_galax_fin] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Архитектор · WorldForge\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_galax_fin] run data modify entity @s text set value {text:"✦ GALaX007\n",color:"#38BDF8",bold:true,extra:[{text:"Architect · WorldForge\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
+
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_lor_fin] run data modify entity @s text set value {text:"◆ lor_odik\n",color:"#C084FC",bold:true,extra:[{text:"Билдер · Декор\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_lor_fin] run data modify entity @s text set value {text:"◆ lor_odik\n",color:"#C084FC",bold:true,extra:[{text:"Builder · Decor\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
+
+execute if score #lang mandela_state matches 0 as @e[tag=holo_npc_callltan_fin] run data modify entity @s text set value {text:"◆ CAlllTAN\n",color:"#00FF88",bold:true,extra:[{text:"Билдер · QA\n",color:"#F4F4F5",bold:false},{text:"[ПКМ · Поговорить]",color:"#A1A1AA",bold:false}]}
+execute if score #lang mandela_state matches 1 as @e[tag=holo_npc_callltan_fin] run data modify entity @s text set value {text:"◆ CAlllTAN\n",color:"#00FF88",bold:true,extra:[{text:"Builder · QA\n",color:"#F4F4F5",bold:false},{text:"[RMB · Talk]",color:"#A1A1AA",bold:false}]}
 
 execute if score #lang mandela_state matches 0 as @e[tag=holo_final_summary] run data modify entity @s text set value {text:"✦ ЗАЛ ИСТИННОЙ ПАМЯТИ ✦\n",color:"#FFD700",bold:true,extra:[{text:"Все 12 комнат очищены · Спасибо за игру!",color:"#00FF88",bold:false}]}
 execute if score #lang mandela_state matches 1 as @e[tag=holo_final_summary] run data modify entity @s text set value {text:"✦ HALL OF TRUE MEMORY ✦\n",color:"#FFD700",bold:true,extra:[{text:"All 12 Rooms Cleared · Thanks for Playing!",color:"#00FF88",bold:false}]}

@@ -5,6 +5,7 @@
 
 # Track whether a valid 3D button/zone click fired this tick (for SoundCell optical lock cue)
 scoreboard players set #ui_cd_was0 mandela_state 0
+scoreboard players set #npc_talked mandela_state 0
 execute if score #btn_cd mandela_state matches 0 run scoreboard players set #ui_cd_was0 mandela_state 1
 
 # Start Lobby buttons
@@ -175,8 +176,45 @@ execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd man
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ SECRET] ","color":"#C084FC","bold":true},{"text":"\"There is NOTHING there\"... or is there?!","color":"#F4F4F5"}]
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] run scoreboard players set #btn_cd mandela_state 15
 
-# Play SoundCell optical target-lock ping on valid 3D button/zone click (speed_up plays its own cue)
-execute if score #ui_cd_was0 mandela_state matches 1 if score #btn_cd mandela_state matches 1.. unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={attack:{}}] unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={interaction:{}}] at @a run playsound mandela:sfx.scanner_lock master @a ~ ~ ~ 100 1 1
+# Interactive Team Author Dialogues (RMB only -> cycle phrases in Start Lobby & Finale Pantheon!)
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_x1miya] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 0
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_x1miya] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_x1miya] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_x1miya
+
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_galax] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 0
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_galax] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_galax] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_galax
+
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_lor] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 0
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_lor] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_lor] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_lor
+
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_callltan] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 0
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_callltan] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_start_callltan] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_callltan
+
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_x1miya] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_x1miya] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_x1miya] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_x1miya
+
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_galax] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_galax] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_galax] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_galax
+
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_lor] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_lor] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_lor] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_lor
+
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_callltan] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_ctx mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_callltan] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_npc_fin_callltan] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:npc/talk_callltan
+
+# Tutorial Mentor X1miya — RMB advances tutorial step-by-step!
+execute as @e[type=minecraft:interaction,tag=ui_tut_next] if score #btn_cd mandela_state matches 0 if score #phase mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run scoreboard players set #npc_talked mandela_state 1
+execute as @e[type=minecraft:interaction,tag=ui_tut_next] if score #btn_cd mandela_state matches 0 if score #phase mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:tutorial/advance
+
+# Play SoundCell optical target-lock ping on valid 3D button/zone click (speed_up & NPC dialogues play their own cues)
+execute if score #ui_cd_was0 mandela_state matches 1 if score #btn_cd mandela_state matches 1.. unless score #npc_talked mandela_state matches 1 unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={attack:{}}] unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={interaction:{}}] at @a run playsound mandela:sfx.scanner_lock master @a ~ ~ ~ 100 1 1
 
 # Always clear interaction and attack data at the end of every tick
 execute as @e[type=minecraft:interaction] run data remove entity @s interaction

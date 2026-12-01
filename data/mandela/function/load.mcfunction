@@ -23,4 +23,5 @@ function mandela:admin/gamerules
 
 execute unless score #initialized mandela_state matches 1 run function mandela:init_defaults
 execute unless score #v2_slabs_fixed mandela_state matches 1 run function mandela:admin/fix_lobby_slabs
-execute unless score #v2_pantheon_v2_built mandela_state matches 1 run function mandela:finale/build_pantheon_step1
+execute unless score #v2_pantheon_v4_built mandela_state matches 1 run function mandela:finale/build_pantheon_step1
+execute unless score #v2_pre4_synced mandela_state matches 1 run function mandela:admin/sync_v2_world_step1

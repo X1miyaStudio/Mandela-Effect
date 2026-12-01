@@ -1,11 +1,9 @@
 scoreboard players set @a lobby 0
 scoreboard players set #phase mandela_state 0
+scoreboard players set #tut_step mandela_state 0
 scoreboard players set #timer_ticks mandela_state 0
 scoreboard players set #timer_sec mandela_state 0
 
-schedule clear mandela:tutorial/step_2
-schedule clear mandela:tutorial/step_3
-schedule clear mandela:tutorial/step_4
 schedule clear mandela:tutorial/practice_start
 schedule clear mandela:tutorial/finish
 schedule clear mandela:finale/start

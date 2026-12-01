@@ -5,18 +5,7 @@
       "count": 1,
       "components": {
         "minecraft:profile": {
-          "id": [
-            1360475501,
-            694699662,
-            -1155135727,
-            1343779162
-          ],
-          "properties": [
-            {
-              "name": "textures",
-              "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NTQ2OTQ2MTQxOCwKICAicHJvZmlsZUlkIiA6ICI1MTE3MzU2ZDI5Njg0NjhlYmIyNjA3MTE1MDE4NzE1YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJYMW1peWEiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA5ZjZlOWQ2ODE5MDE3Nzg0NDVhOWYzM2VmYTM1ZTdhMTQ0NjBhNGJkYWI4YWQyM2IxOGVkZGU3NzBlOTk2MSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjRhYWZjNDUxYWEyY2MzNGRkYzcyNjUyMTE2Nzg1ODVjMGVmNGRhNGQzMmVkYjc1ZWNlYzFiZDhiNTQwODM4MSIKICAgIH0KICB9Cn0="
-            }
-          ]
+          "name": "X1miya"
         }
       }
     },

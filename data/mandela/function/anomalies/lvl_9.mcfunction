@@ -1,9 +1,10 @@
 # Room 09 Anomalies: Белый Переход №08 / Sector 08 Passage (cx=430, cz=-358)
 
-# Anomaly 1: Ceiling Exit Sign mutates to crimson upside-down [ ◂ ВЫХОД 00 · EXIT 00 ]
+# Anomaly 1: Ceiling Exit Sign mutates to crimson upside-down [ ◂ ВЫХОД 00 · EXIT 00 ] (fixed on BOTH sides)
 execute if score #anomaly_id mandela_state matches 1 run fill 429 134 -352 431 134 -352 minecraft:red_concrete
 execute if score #anomaly_id mandela_state matches 1 run kill @e[tag=r9_sign]
-execute if score #anomaly_id mandela_state matches 1 run summon minecraft:text_display 430.5 134.18 -352.15 {Tags:["room_base_ent","room_ent_9","r9_sign"],billboard:"vertical",alignment:"center",background:-15592942,default_background:0b,line_width:240,see_through:0b,shadow:1b,brightness:{block:15,sky:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,1f,0f],scale:[0.72f,0.72f,0.1f],translation:[0f,0f,0f]},text:{"text":"[ ◂ ВЫХОД 00 · EXIT 00 ]","color":"#F87171","bold":true}}
+execute if score #anomaly_id mandela_state matches 1 run summon minecraft:text_display 430.5 134.62 -352.04 {Rotation:[180.0f,0.0f],Tags:["room_base_ent","room_ent_9","r9_sign"],billboard:"fixed",alignment:"center",background:-15592942,default_background:0b,line_width:240,see_through:0b,shadow:1b,brightness:{block:15,sky:15},transformation:{left_rotation:[0f,0f,1f,0f],right_rotation:[0f,0f,0f,1f],scale:[0.70f,0.70f,0.70f],translation:[0f,0f,0f]},text:{"text":"[ ◂ ВЫХОД 00 · EXIT 00 ]","color":"#F87171","bold":true}}
+execute if score #anomaly_id mandela_state matches 1 run summon minecraft:text_display 430.5 134.62 -350.96 {Rotation:[0.0f,0.0f],Tags:["room_base_ent","room_ent_9","r9_sign"],billboard:"fixed",alignment:"center",background:-15592942,default_background:0b,line_width:240,see_through:0b,shadow:1b,brightness:{block:15,sky:15},transformation:{left_rotation:[0f,0f,1f,0f],right_rotation:[0f,0f,0f,1f],scale:[0.70f,0.70f,0.70f],translation:[0f,0f,0f]},text:{"text":"[ ◂ ВЫХОД 00 · EXIT 00 ]","color":"#F87171","bold":true}}
 
 # Anomaly 2: West Poster Row — middle poster turns crimson with oversized protruding skull
 execute if score #anomaly_id mandela_state matches 2 run fill 425 130 -359 425 131 -359 minecraft:red_nether_bricks strict

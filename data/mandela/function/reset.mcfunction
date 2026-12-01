@@ -1,6 +1,3 @@
-schedule clear mandela:tutorial/step_2
-schedule clear mandela:tutorial/step_3
-schedule clear mandela:tutorial/step_4
 schedule clear mandela:tutorial/practice_start
 schedule clear mandela:tutorial/finish
 schedule clear mandela:finale/start

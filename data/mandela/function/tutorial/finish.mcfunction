@@ -1,6 +1,3 @@
-schedule clear mandela:tutorial/step_2
-schedule clear mandela:tutorial/step_3
-schedule clear mandela:tutorial/step_4
 schedule clear mandela:tutorial/practice_start
 schedule clear mandela:tutorial/finish
 schedule clear mandela:level/shift_fx_1
@@ -9,6 +6,7 @@ schedule clear mandela:level/begin_answer
 schedule clear mandela:level/reveal_end
 
 scoreboard players set #phase mandela_state 0
+scoreboard players set #tut_step mandela_state 0
 scoreboard players set #tutorial_done mandela_state 1
 kill @e[tag=room_mem_ent]
 kill @e[tag=room_anom_ent]

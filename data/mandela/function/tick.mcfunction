@@ -6,7 +6,7 @@ scoreboard players enable @a rate
 scoreboard players enable @a lobby
 scoreboard players enable @a skip
 
-# New-player join handling (LAN / Aternos no-OP safe)
+# New-player join handling (LAN / Aternos no-OP safe) + 25t grace delay so client finishes loading before Intro Cutscene!
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set #new_join_flag mandela_state 1
 execute as @a unless score @s mandela_join matches 1 run gamemode adventure @s[team=!X1miyaStudio]
 execute as @a unless score @s mandela_join matches 1 run clear @s
@@ -17,9 +17,14 @@ execute as @a unless score @s mandela_join matches 1 run tp @s 500.5 129.0 -511.
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:root
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:entered_lobby
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set @s mandela_join 1
-execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run function mandela:intro/start
-execute if score #new_join_flag mandela_state matches 1 if score #intro_played mandela_state matches 0 if score #phase mandela_state matches 0 run scoreboard players set #intro_played mandela_state 1
+execute if score #new_join_flag mandela_state matches 1 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 unless score #intro_timer mandela_state matches 1.. unless score #intro_delay mandela_state matches 1.. run scoreboard players set #intro_delay mandela_state 25
 scoreboard players set #new_join_flag mandela_state 0
+
+# Delayed first-join opening cutscene trigger (plays ONCE per world, 1.25s after join so chunks & RP finish loading)
+execute if score #intro_delay mandela_state matches 1.. run scoreboard players remove #intro_delay mandela_state 1
+execute if score #intro_delay mandela_state matches 0 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 if entity @a run function mandela:intro/start
+execute if score #intro_delay mandela_state matches 0 run scoreboard players set #intro_played mandela_state 1
+execute if score #intro_delay mandela_state matches 0 run scoreboard players set #intro_delay mandela_state -1
 
 # Cooldown & Run stopwatch
 execute if score #btn_cd mandela_state matches 1.. run scoreboard players remove #btn_cd mandela_state 1
@@ -40,6 +45,12 @@ execute if score #finale_timer mandela_state matches 1.. run function mandela:fi
 # Active level countdown & live actionbar HUD (Phase 1 = Memorize, Phase 3 = Answer)
 execute if score #phase mandela_state matches 1 run function mandela:level/timer_tick
 execute if score #phase mandela_state matches 3 run function mandela:level/timer_tick
+
+# Interactive RMB Tutorial actionbar prompt (shown while player talks with X1miya in Study)
+execute if score #phase mandela_state matches 0 if score #tut_step mandela_state matches 1..3 if score #lang mandela_state matches 0 run title @a actionbar ["",{"text":"▸ ","color":"#FFD700","bold":true},{"text":"ПКМ по X1miya","color":"#00FF88","bold":true},{"text":" → продолжить обучение (","color":"#E4E4E7"},{"score":{"name":"#tut_step","objective":"mandela_state"},"color":"#38BDF8","bold":true},{"text":"/4) ","color":"#E4E4E7"},{"text":"◂","color":"#FFD700","bold":true}]
+execute if score #phase mandela_state matches 0 if score #tut_step mandela_state matches 4 if score #lang mandela_state matches 0 run title @a actionbar ["",{"text":"▸ ","color":"#FFD700","bold":true},{"text":"ПКМ по X1miya","color":"#00FF88","bold":true},{"text":" → начать практику! (4/4) ","color":"#38BDF8","bold":true},{"text":"◂","color":"#FFD700","bold":true}]
+execute if score #phase mandela_state matches 0 if score #tut_step mandela_state matches 1..3 if score #lang mandela_state matches 1 run title @a actionbar ["",{"text":"▸ ","color":"#FFD700","bold":true},{"text":"Right-Click X1miya","color":"#00FF88","bold":true},{"text":" → continue tutorial (","color":"#E4E4E7"},{"score":{"name":"#tut_step","objective":"mandela_state"},"color":"#38BDF8","bold":true},{"text":"/4) ","color":"#E4E4E7"},{"text":"◂","color":"#FFD700","bold":true}]
+execute if score #phase mandela_state matches 0 if score #tut_step mandela_state matches 4 if score #lang mandela_state matches 1 run title @a actionbar ["",{"text":"▸ ","color":"#FFD700","bold":true},{"text":"Right-Click X1miya","color":"#00FF88","bold":true},{"text":" → start practice! (4/4) ","color":"#38BDF8","bold":true},{"text":"◂","color":"#FFD700","bold":true}]
 
 # 3D Interaction entity polling (Spyglass-safe RMB + LMB)
 function mandela:ui/handle_interactions

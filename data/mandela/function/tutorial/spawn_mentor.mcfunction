@@ -1,7 +1,12 @@
 # Tutorial Study Mentor NPC (X1miya at 428.5 129.0 -524.5, facing arrival 430.5 -525.5)
-# Always tp mannequins to Y=-200 BEFORE kill to prevent death animation!
-tp @e[type=minecraft:mannequin,tag=npc_tutorial_x1miya] ~ -200 ~
+# Safely dispose any old tutorial mannequin underground (4t delayed kill -> ZERO death animation!)
+execute as @e[type=minecraft:mannequin,tag=npc_tutorial_x1miya] run tp @s 428.5 -200.0 -524.5
+tag @e[type=minecraft:mannequin,tag=npc_tutorial_x1miya] add discard_mannequin
+tag @e[type=minecraft:mannequin,tag=npc_tutorial_x1miya] remove npc_tutorial_x1miya
+schedule function mandela:admin/dispose_mannequins 4t replace
 kill @e[tag=npc_tutorial_x1miya]
 
-summon minecraft:mannequin 428.5 129.0 -524.5 {Rotation:[-115.0f,0.0f],Tags:["v2_npc","npc_tutorial_x1miya"],immovable:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,hide_description:1b,profile:{id:[I;1360475501,694699662,-1155135727,1343779162],properties:[{name:"textures",value:"ewogICJ0aW1lc3RhbXAiIDogMTc5NTQ2OTQ2MTQxOCwKICAicHJvZmlsZUlkIiA6ICI1MTE3MzU2ZDI5Njg0NjhlYmIyNjA3MTE1MDE4NzE1YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJYMW1peWEiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA5ZjZlOWQ2ODE5MDE3Nzg0NDVhOWYzM2VmYTM1ZTdhMTQ0NjBhNGJkYWI4YWQyM2IxOGVkZGU3NzBlOTk2MSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjRhYWZjNDUxYWEyY2MzNGRkYzcyNjUyMTE2Nzg1ODVjMGVmNGRhNGQzMmVkYjc1ZWNlYzFiZDhiNTQwODM4MSIKICAgIH0KICB9Cn0="}]}}
-summon minecraft:text_display 428.5 131.25 -524.5 {Tags:["v2_npc","npc_tutorial_x1miya","holo_npc_x1miya_tut"],alignment:"center",billboard:"vertical",background:1711276032,default_background:0b,line_width:190,see_through:0b,shadow:1b,brightness:{block:15,sky:15},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.62f,0.62f,0.62f],translation:[0.0f,0.0f,0.0f]},text:{"text":"","extra":[{"text":"★ X1miya\n","color":"#FFD700","bold":true},{"text":"Наставник обучения","color":"#38BDF8","bold":false}]}}
+# Live licensed Mojang skin for X1miya + RMB dialogue hitbox + dynamic hologram
+summon minecraft:mannequin 428.5 129.0 -524.5 {Rotation:[-115.0f,0.0f],Tags:["v2_npc","npc_tutorial_x1miya"],immovable:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,hide_description:1b,profile:{name:"X1miya"}}
+summon minecraft:interaction 428.5 129.0 -524.5 {Tags:["v2_npc","npc_tutorial_x1miya","ui_tut_next"],width:1.1f,height:2.2f,response:1b}
+summon minecraft:text_display 428.5 131.35 -524.5 {Tags:["v2_npc","npc_tutorial_x1miya","holo_npc_x1miya_tut"],alignment:"center",billboard:"vertical",background:1711276032,default_background:0b,line_width:210,see_through:0b,shadow:1b,brightness:{block:15,sky:15},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.60f,0.60f,0.60f],translation:[0.0f,0.0f,0.0f]},text:{"text":"","extra":[{"text":"★ X1miya\n","color":"#FFD700","bold":true},{"text":"Наставник обучения\n","color":"#38BDF8","bold":false},{"text":"[ПКМ · Продолжить диалог]","color":"#00FF88","bold":false}]}}
