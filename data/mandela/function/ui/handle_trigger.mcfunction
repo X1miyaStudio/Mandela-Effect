@@ -5,7 +5,8 @@ execute if score #ui_val mandela_state matches 1 run function mandela:tutorial/s
 execute if score #ui_val mandela_state matches 4 run function mandela:tutorial/finish
 execute if score #ui_val mandela_state matches 5 run function mandela:tutorial/practice_start
 execute if score #ui_val mandela_state matches 6 run function mandela:level/speed_up
-execute if score #ui_val mandela_state matches 7 run function mandela:intro/finish
+execute if score #ui_val mandela_state matches 7 if score #intro_timer mandela_state matches 1.. run function mandela:intro/finish
+execute if score #ui_val mandela_state matches 7 if score #finale_timer mandela_state matches 1.. run function mandela:finale/cutscene_finish
 execute if score #ui_val mandela_state matches 8 run function mandela:level/next_room
 execute if score #ui_val mandela_state matches 9 run function mandela:level/retry_room
 execute if score #ui_val mandela_state matches 10 if score #phase mandela_state matches 4 if score #run_active mandela_state matches 1 run function mandela:level/reveal_end

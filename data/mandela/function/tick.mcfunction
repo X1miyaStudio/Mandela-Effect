@@ -37,6 +37,10 @@ execute as @a[scores={stats=1..}] run function mandela:ui/show_stats
 execute as @a[scores={rate=1..}] run function mandela:ui/handle_rate
 execute as @a[scores={lobby=1..}] run function mandela:lobby/back_to_start
 
+# Active 3rd-person Cutscenes (Intro & Grand Pantheon Finale)
+execute if score #intro_timer mandela_state matches 1.. run function mandela:intro/tick
+execute if score #finale_timer mandela_state matches 1.. run function mandela:finale/cutscene_tick
+
 # Active level countdown & live actionbar HUD (Phase 1 = Memorize, Phase 3 = Answer)
 execute if score #phase mandela_state matches 1 run function mandela:level/timer_tick
 execute if score #phase mandela_state matches 3 run function mandela:level/timer_tick

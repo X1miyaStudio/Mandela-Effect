@@ -9,11 +9,6 @@ schedule clear mandela:tutorial/step_4
 schedule clear mandela:tutorial/practice_start
 schedule clear mandela:tutorial/finish
 schedule clear mandela:finale/start
-schedule clear mandela:finale/step_2
-schedule clear mandela:finale/step_3
-schedule clear mandela:finale/step_4
-schedule clear mandela:finale/step_5
-schedule clear mandela:finale/step_6
 schedule clear mandela:level/shift_fx_1
 schedule clear mandela:level/shift_fx_2
 schedule clear mandela:level/begin_answer
@@ -22,6 +17,14 @@ schedule clear mandela:level/endless_next
 schedule clear mandela:level/spooky_1
 schedule clear mandela:level/spooky_2
 schedule clear mandela:level/spooky_3
+
+scoreboard players set #intro_timer mandela_state 0
+scoreboard players set #finale_timer mandela_state 0
+tag @a remove in_cutscene
+tp @e[type=minecraft:mannequin,tag=intro_hero] ~ -200 ~
+tp @e[type=minecraft:mannequin,tag=finale_hero] ~ -200 ~
+kill @e[tag=intro_prop]
+kill @e[tag=finale_prop]
 
 kill @e[tag=room_mem_ent]
 kill @e[tag=room_anom_ent]

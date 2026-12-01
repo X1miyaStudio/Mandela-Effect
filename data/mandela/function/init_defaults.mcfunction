@@ -58,6 +58,8 @@ scoreboard players set #act3_unlocked mandela_state 0
 scoreboard players set #endless_score mandela_state 0
 scoreboard players set #endless_last mandela_state 0
 scoreboard players set #btn_cd mandela_state 0
+scoreboard players set #intro_timer mandela_state 0
+scoreboard players set #finale_timer mandela_state 0
 scoreboard players set #spooky_stage mandela_state 0
 scoreboard players set #run_active mandela_state 0
 scoreboard players set #run_ticks mandela_state 0
