@@ -33,19 +33,7 @@ scoreboard players set #keep_prefs mandela_state 1
 function mandela:init_defaults
 scoreboard players set #keep_prefs mandela_state 0
 
-function mandela:anomalies/reset_tutorial
-function mandela:anomalies/reset_1
-function mandela:anomalies/reset_2
-function mandela:anomalies/reset_3
-function mandela:anomalies/reset_4
-function mandela:anomalies/reset_5
-function mandela:anomalies/reset_6
-function mandela:anomalies/reset_7
-function mandela:anomalies/reset_8
-function mandela:anomalies/reset_9
-function mandela:anomalies/reset_10
-function mandela:anomalies/reset_11
-function mandela:anomalies/reset_12
+function mandela:admin/reset_all_rooms_step1
 
 execute as @a run spectate
 gamemode adventure @a[gamemode=spectator]

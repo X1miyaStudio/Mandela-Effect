@@ -82,17 +82,5 @@ function mandela:admin/gamerules
 
 # Fresh-world silent baseline sync (skipped during manual reset since reset handles rooms itself)
 execute unless score #keep_prefs mandela_state matches 1 run setworldspawn 500 129 -512 180 0
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_tutorial
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_1
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_2
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_3
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_4
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_5
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_6
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_7
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_8
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_9
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_10
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_11
-execute unless score #keep_prefs mandela_state matches 1 run function mandela:anomalies/reset_12
+execute unless score #keep_prefs mandela_state matches 1 run function mandela:admin/reset_all_rooms_step1
 execute unless score #keep_prefs mandela_state matches 1 run function mandela:lobby/refresh_hub_displays

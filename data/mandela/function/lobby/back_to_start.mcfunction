@@ -1,4 +1,5 @@
 scoreboard players set @a lobby 0
+scoreboard players set #run_active mandela_state 0
 scoreboard players set #phase mandela_state 0
 scoreboard players set #tut_step mandela_state 0
 scoreboard players set #timer_ticks mandela_state 0
