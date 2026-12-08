@@ -27,21 +27,10 @@ title @a actionbar ""
 bossbar set mandela:progress visible false
 
 # Ensure the Elevated Celestial Pantheon Final Lobby + Sky-Islands Vista is built
-execute unless score #v2_pantheon_v2_built mandela_state matches 1 run function mandela:finale/build_pantheon_step1
+execute unless score #v2_pantheon_v7_built mandela_state matches 1 run function mandela:finale/build_pantheon_step1
 
-# Reset all 12 room interiors cleanly
-function mandela:anomalies/reset_1
-function mandela:anomalies/reset_2
-function mandela:anomalies/reset_3
-function mandela:anomalies/reset_4
-function mandela:anomalies/reset_5
-function mandela:anomalies/reset_6
-function mandela:anomalies/reset_7
-function mandela:anomalies/reset_8
-function mandela:anomalies/reset_9
-function mandela:anomalies/reset_10
-function mandela:anomalies/reset_11
-function mandela:anomalies/reset_12
+# Reset all 12 room interiors cleanly (with temporary forceload for distant chunks)
+function mandela:admin/reset_all_rooms_step1
 
 # Grant Finale Advancements
 advancement grant @a only mandela:completed
