@@ -10,9 +10,9 @@ kill @e[tag=room_anom_ent]
 clear @a minecraft:spyglass
 title @a actionbar ""
 
-execute at @a run playsound mandela:sfx.anomaly_correct master @a ~ ~ ~ 100 1 1
-execute at @a run playsound minecraft:entity.player.levelup master @a ~ ~ ~ 0.9 1.25
-execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 0.9 1.4
+execute as @a at @s run playsound mandela:sfx.anomaly_correct master @s ~ ~ ~ 100 1 1
+execute as @a at @s run playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.9 1.25
+execute as @a at @s run playsound minecraft:block.amethyst_block.chime master @s ~ ~ ~ 0.9 1.4
 
 title @a times 4 32 8
 execute if score #lang mandela_state matches 0 run title @a title ["",{"text":"✓ ","color":"#00FF88"},{"text":"ВЕРНО!","color":"#00FF88","bold":true},{"text":" ✓","color":"#00FF88"}]
@@ -100,13 +100,13 @@ execute if score #level12_done mandela_state matches 1 run scoreboard players ad
 scoreboard players operation #act3_done mandela_state = #act3_done_cnt mandela_state
 
 # Unlock Act II when >= 3 rooms of Act I are cleared
-execute if score #act1_done_cnt mandela_state matches 3.. if score #act2_unlocked mandela_state matches 0 at @a run playsound minecraft:block.end_portal_frame.fill master @a ~ ~ ~ 0.9 1.15
+execute if score #act1_done_cnt mandela_state matches 3.. if score #act2_unlocked mandela_state matches 0 as @a at @s run playsound minecraft:block.end_portal_frame.fill master @s ~ ~ ~ 0.9 1.15
 execute if score #act1_done_cnt mandela_state matches 3.. if score #act2_unlocked mandela_state matches 0 if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#38BDF8","bold":true},{"text":"[✦ АКТ II ОТКРЫТ!] ","color":"#38BDF8","bold":true},{"text":"Разблокированы комнаты ","color":"#F4F4F5"},{"text":"05–08","color":"#FFD700","bold":true},{"text":" в Зале Уровней!","color":"#F4F4F5"}]
 execute if score #act1_done_cnt mandela_state matches 3.. if score #act2_unlocked mandela_state matches 0 if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#38BDF8","bold":true},{"text":"[✦ ACT II UNLOCKED!] ","color":"#38BDF8","bold":true},{"text":"Rooms ","color":"#F4F4F5"},{"text":"05–08","color":"#FFD700","bold":true},{"text":" are now open in the Levels Hub!","color":"#F4F4F5"}]
 execute if score #act1_done_cnt mandela_state matches 3.. run scoreboard players set #act2_unlocked mandela_state 1
 
 # Unlock Act III when >= 3 rooms of Act II are cleared
-execute if score #act2_done_cnt mandela_state matches 3.. if score #act3_unlocked mandela_state matches 0 at @a run playsound minecraft:block.end_portal_frame.fill master @a ~ ~ ~ 0.9 1.15
+execute if score #act2_done_cnt mandela_state matches 3.. if score #act3_unlocked mandela_state matches 0 as @a at @s run playsound minecraft:block.end_portal_frame.fill master @s ~ ~ ~ 0.9 1.15
 execute if score #act2_done_cnt mandela_state matches 3.. if score #act3_unlocked mandela_state matches 0 if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ АКТ III ОТКРЫТ!] ","color":"#C084FC","bold":true},{"text":"Разблокированы комнаты ","color":"#F4F4F5"},{"text":"09–12 (Ядро)","color":"#FFD700","bold":true},{"text":" в Зале Уровней!","color":"#F4F4F5"}]
 execute if score #act2_done_cnt mandela_state matches 3.. if score #act3_unlocked mandela_state matches 0 if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ ACT III UNLOCKED!] ","color":"#C084FC","bold":true},{"text":"Rooms ","color":"#F4F4F5"},{"text":"09–12 (Core)","color":"#FFD700","bold":true},{"text":" are now open in the Levels Hub!","color":"#F4F4F5"}]
 execute if score #act2_done_cnt mandela_state matches 3.. run scoreboard players set #act3_unlocked mandela_state 1

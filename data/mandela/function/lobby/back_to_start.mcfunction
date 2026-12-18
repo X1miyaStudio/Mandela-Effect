@@ -46,4 +46,4 @@ bossbar set mandela:progress visible false
 tp @a 500.5 129.0 -511.5 180 0
 advancement grant @a only mandela:entered_lobby
 function mandela:lobby/refresh_hub_displays
-execute at @a run playsound minecraft:entity.enderman.teleport master @a ~ ~ ~ 0.8 1.1
+execute as @a at @s run playsound minecraft:entity.enderman.teleport master @s ~ ~ ~ 0.8 1.1

@@ -8,7 +8,7 @@ execute if score #npc_ctx mandela_state matches 0 if score #dlg_galax mandela_st
 execute if score #npc_ctx mandela_state matches 1 if score #dlg_galax mandela_state matches 4.. run scoreboard players set #dlg_galax mandela_state 1
 
 particle minecraft:glow ~ ~2.1 ~ 0.25 0.18 0.25 0.01 8 force
-execute at @a run playsound minecraft:block.note_block.chime master @a ~ ~ ~ 0.8 1.05
+execute as @a at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 0.8 1.05
 
 # --- START LOBBY DIALOGUES (#npc_ctx = 0) ---
 execute if score #npc_ctx mandela_state matches 0 if score #dlg_galax mandela_state matches 1 if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#38BDF8","bold":true},{"text":"[✦ GALaX007] ","color":"#38BDF8","bold":true},{"text":"Йоу! Я GALaX007, архитектор игровых локаций. Каждую комнату мы строили так, чтобы даже одна сдвинутая деталь резала глаз. ","color":"#F4F4F5"},{"text":"[1/4 · ПКМ → далее]","color":"#71717A"}]

@@ -10,9 +10,9 @@ kill @e[tag=room_anom_ent]
 clear @a minecraft:spyglass
 title @a actionbar ""
 
-execute at @a run playsound mandela:sfx.anomaly_wrong master @a ~ ~ ~ 100 1 1
-execute at @a run playsound minecraft:entity.villager.no master @a ~ ~ ~ 0.9 0.9
-execute at @a run playsound minecraft:block.beacon.deactivate master @a ~ ~ ~ 0.6 1.1
+execute as @a at @s run playsound mandela:sfx.anomaly_wrong master @s ~ ~ ~ 100 1 1
+execute as @a at @s run playsound minecraft:entity.villager.no master @s ~ ~ ~ 0.9 0.9
+execute as @a at @s run playsound minecraft:block.beacon.deactivate master @s ~ ~ ~ 0.6 1.1
 
 title @a times 4 36 8
 execute if score #lang mandela_state matches 0 run title @a title ["",{"text":"✖ ","color":"#F87171"},{"text":"ОШИБКА","color":"#F87171","bold":true},{"text":" ✖","color":"#F87171"}]

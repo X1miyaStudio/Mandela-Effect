@@ -33,7 +33,7 @@ scoreboard players set @a levels_completed 0
 bossbar set mandela:progress value 0
 
 function mandela:lobby/refresh_hub_displays
-execute at @a run playsound minecraft:block.note_block.pling master @a ~ ~ ~ 1 1.35
+execute as @a at @s run playsound minecraft:block.note_block.pling master @s ~ ~ ~ 1 1.35
 
 execute if score #lang mandela_state matches 0 if score #mode mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[✦ РЕЖИМ] ","color":"#00FF88","bold":true},{"text":"Выбран режим: ","color":"#E4E4E7"},{"text":"Классика (12 комнат · 35с / 35с)","color":"#00FF88","bold":true}]
 execute if score #lang mandela_state matches 0 if score #mode mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#F87171","bold":true},{"text":"[✦ РЕЖИМ] ","color":"#F87171","bold":true},{"text":"Выбран режим: ","color":"#E4E4E7"},{"text":"Хардкор (3 жизни · 20с / 18с)","color":"#F87171","bold":true}]

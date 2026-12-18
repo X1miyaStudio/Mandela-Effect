@@ -8,7 +8,7 @@ execute if score #npc_ctx mandela_state matches 0 if score #dlg_lor mandela_stat
 execute if score #npc_ctx mandela_state matches 1 if score #dlg_lor mandela_state matches 4.. run scoreboard players set #dlg_lor mandela_state 1
 
 particle minecraft:cherry_leaves ~ ~2.1 ~ 0.25 0.18 0.25 0.01 8 force
-execute at @a run playsound minecraft:block.note_block.chime master @a ~ ~ ~ 0.8 1.45
+execute as @a at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 0.8 1.45
 
 # --- START LOBBY DIALOGUES (#npc_ctx = 0) ---
 execute if score #npc_ctx mandela_state matches 0 if score #dlg_lor mandela_state matches 1 if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[◆ lor_odik] ","color":"#C084FC","bold":true},{"text":"Привет! Я lor_odik — отвечал за декор, атмосферу и те самые мелкие детали, из-за которых ты начнёшь сомневаться в памяти. ","color":"#F4F4F5"},{"text":"[1/4 · ПКМ → далее]","color":"#71717A"}]

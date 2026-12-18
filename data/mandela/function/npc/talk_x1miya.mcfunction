@@ -8,7 +8,7 @@ execute if score #npc_ctx mandela_state matches 0 if score #dlg_x1miya mandela_s
 execute if score #npc_ctx mandela_state matches 1 if score #dlg_x1miya mandela_state matches 4.. run scoreboard players set #dlg_x1miya mandela_state 1
 
 particle minecraft:end_rod ~ ~2.1 ~ 0.25 0.18 0.25 0.01 8 force
-execute at @a run playsound minecraft:block.note_block.chime master @a ~ ~ ~ 0.8 1.25
+execute as @a at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 0.8 1.25
 
 # --- START LOBBY DIALOGUES (#npc_ctx = 0) ---
 execute if score #npc_ctx mandela_state matches 0 if score #dlg_x1miya mandela_state matches 1 if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#FFD700","bold":true},{"text":"[★ X1miya] ","color":"#FFD700","bold":true},{"text":"Привет! Добро пожаловать в Центр Памяти X1miyaStudio. Я X1miya — собрал движок, 3D-терминалы и ресурспак этой версии 2.0. ","color":"#F4F4F5"},{"text":"[1/4 · ПКМ → далее]","color":"#71717A"}]

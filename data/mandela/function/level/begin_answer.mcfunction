@@ -4,8 +4,8 @@ scoreboard players set #timer_ticks mandela_state 0
 
 effect clear @a minecraft:blindness
 effect clear @a minecraft:darkness
-execute at @a run playsound minecraft:block.beacon.power_select master @a ~ ~ ~ 0.8 1.15
-execute at @a run playsound minecraft:block.amethyst_block.resonate master @a ~ ~ ~ 0.9 1.0
+execute as @a at @s run playsound minecraft:block.beacon.power_select master @s ~ ~ ~ 0.8 1.15
+execute as @a at @s run playsound minecraft:block.amethyst_block.resonate master @s ~ ~ ~ 0.9 1.0
 
 # Compute Answer duration: Classic=35s, Hardcore=18s, Endless=max(14, 30 - score/2), Tutorial=30s
 scoreboard players set #timer_sec mandela_state 35

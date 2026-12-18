@@ -165,13 +165,13 @@ execute as @e[type=minecraft:interaction,tag=ui_fin_projects] if score #btn_cd m
 execute as @e[type=minecraft:interaction,tag=ui_fin_projects] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] run function mandela:ui/our_maps
 
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] run advancement grant @a only mandela:easter_egg
-execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 1 1.4
+execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] as @a at @s run playsound minecraft:block.amethyst_block.chime master @s ~ ~ ~ 1 1.4
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ СЕКРЕТ] ","color":"#C084FC","bold":true},{"text":"«Там НИЧЕГО нет»... а пасхалка всё-таки была!","color":"#F4F4F5"}]
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ SECRET] ","color":"#C084FC","bold":true},{"text":"\"There is NOTHING there\"... or is there?!","color":"#F4F4F5"}]
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] run scoreboard players set #btn_cd mandela_state 15
 
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] run advancement grant @a only mandela:easter_egg
-execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 1 1.4
+execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] as @a at @s run playsound minecraft:block.amethyst_block.chime master @s ~ ~ ~ 1 1.4
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ СЕКРЕТ] ","color":"#C084FC","bold":true},{"text":"«Там НИЧЕГО нет»... а пасхалка всё-таки была!","color":"#F4F4F5"}]
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#C084FC","bold":true},{"text":"[✦ SECRET] ","color":"#C084FC","bold":true},{"text":"\"There is NOTHING there\"... or is there?!","color":"#F4F4F5"}]
 execute as @e[type=minecraft:interaction,tag=ui_fin_secret] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] run scoreboard players set #btn_cd mandela_state 15
@@ -214,7 +214,7 @@ execute as @e[type=minecraft:interaction,tag=ui_tut_next] if score #btn_cd mande
 execute as @e[type=minecraft:interaction,tag=ui_tut_next] if score #btn_cd mandela_state matches 0 if score #phase mandela_state matches 0 if entity @s[nbt={interaction:{}}] at @s run function mandela:tutorial/advance
 
 # Play SoundCell optical target-lock ping on valid 3D button/zone click (speed_up & NPC dialogues play their own cues)
-execute if score #ui_cd_was0 mandela_state matches 1 if score #btn_cd mandela_state matches 1.. unless score #npc_talked mandela_state matches 1 unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={attack:{}}] unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={interaction:{}}] at @a run playsound mandela:sfx.scanner_lock master @a ~ ~ ~ 100 1 1
+execute if score #ui_cd_was0 mandela_state matches 1 if score #btn_cd mandela_state matches 1.. unless score #npc_talked mandela_state matches 1 unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={attack:{}}] unless entity @e[type=minecraft:interaction,tag=ui_ready_shift,nbt={interaction:{}}] as @a at @s run playsound mandela:sfx.scanner_lock master @s ~ ~ ~ 100 1 1
 
 # Always clear interaction and attack data at the end of every tick
 execute as @e[type=minecraft:interaction] run data remove entity @s interaction

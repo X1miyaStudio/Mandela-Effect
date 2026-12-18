@@ -18,8 +18,8 @@ execute if score #finale_timer mandela_state matches 6 run gamemode spectator @a
 execute if score #finale_timer mandela_state matches 6 run tp @a[tag=in_cutscene] 640.5 171.88 -512.0 facing 650.5 168.5 -528.5
 execute if score #finale_timer mandela_state matches 6 as @a[tag=in_cutscene] run spectate @e[tag=finale_cam,limit=1] @s
 
-execute if score #finale_timer mandela_state matches 6 at @a run playsound mandela:sfx.finale_fanfare master @a ~ ~ ~ 100 1 1
-execute if score #finale_timer mandela_state matches 6 at @a run playsound minecraft:ui.toast.challenge_complete master @a ~ ~ ~ 0.9 1.0
+execute if score #finale_timer mandela_state matches 6 as @a at @s run playsound mandela:sfx.finale_fanfare master @s ~ ~ ~ 100 1 1
+execute if score #finale_timer mandela_state matches 6 as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 0.9 1.0
 execute if score #finale_timer mandela_state matches 6 run title @a times 8 48 10
 execute if score #finale_timer mandela_state matches 6 if score #lang mandela_state matches 0 run title @a title ["",{"text":"★ ","color":"#FFD700"},{"text":"ПОЗДРАВЛЯЕМ!","color":"#00FF88","bold":true},{"text":" ★","color":"#FFD700"}]
 execute if score #finale_timer mandela_state matches 6 if score #lang mandela_state matches 0 run title @a subtitle {"text":"Добро пожаловать в Зал Истинной Памяти","color":"#F4F4F5"}
@@ -34,7 +34,7 @@ execute if score #finale_timer mandela_state matches 9 run data merge entity @e[
 execute if score #finale_timer mandela_state matches 9 as @e[tag=finale_cam,limit=1] run tp @s 660.5 173.0 -512.5 facing 650.5 168.5 -529.0
 execute if score #finale_timer mandela_state matches 15..185 run particle minecraft:end_rod 650.5 169.0 -529.5 1.8 1.4 0.8 0.03 8 force
 execute if score #finale_timer mandela_state matches 35 run particle minecraft:totem_of_undying 650.5 169.0 -529.5 1.4 1.2 1.4 0.35 65 force
-execute if score #finale_timer mandela_state matches 35 at @a run playsound minecraft:entity.firework_rocket.launch master @a ~ ~ ~ 0.8 1.2
+execute if score #finale_timer mandela_state matches 35 as @a at @s run playsound minecraft:entity.firework_rocket.launch master @s ~ ~ ~ 0.8 1.2
 
 # --- ACT 2 (Ticks 75..144): Majestic Sweep Past Trophy Altar & Founders (X1miya & GALaX007) ---
 execute if score #finale_timer mandela_state matches 75 run data merge entity @e[tag=finale_cam,limit=1] {teleport_duration:58}
@@ -44,7 +44,7 @@ execute if score #finale_timer mandela_state matches 80 if score #lang mandela_s
 execute if score #finale_timer mandela_state matches 80 if score #lang mandela_state matches 0 run title @a subtitle {"text":"X1miya · GALaX007 · lor_odik · CAlllTAN","color":"#38BDF8"}
 execute if score #finale_timer mandela_state matches 80 if score #lang mandela_state matches 1 run title @a title ["",{"text":"✦ ","color":"#C084FC"},{"text":"X1miyaStudio","color":"#FFD700","bold":true},{"text":" ✦","color":"#C084FC"}]
 execute if score #finale_timer mandela_state matches 80 if score #lang mandela_state matches 1 run title @a subtitle {"text":"X1miya · GALaX007 · lor_odik · CAlllTAN","color":"#38BDF8"}
-execute if score #finale_timer mandela_state matches 100 at @a run playsound minecraft:entity.firework_rocket.twinkle master @a ~ ~ ~ 0.9 1.0
+execute if score #finale_timer mandela_state matches 100 as @a at @s run playsound minecraft:entity.firework_rocket.twinkle master @s ~ ~ ~ 0.9 1.0
 execute if score #finale_timer mandela_state matches 100 run particle minecraft:totem_of_undying 650.5 171.5 -520.5 3.5 2.0 3.5 0.3 80 force
 
 # --- ACT 3 (Ticks 145..205): Smooth Glide STRAIGHT INTO Hero's Own Eyes (650.5 167.62 -511.5) ---

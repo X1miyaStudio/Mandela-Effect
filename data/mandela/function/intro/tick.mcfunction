@@ -10,8 +10,8 @@ execute if score #intro_timer mandela_state matches 2 as @e[tag=intro_cam,limit=
 execute if score #intro_timer mandela_state matches 2 run gamemode spectator @a[tag=in_cutscene]
 execute if score #intro_timer mandela_state matches 2 run tp @a[tag=in_cutscene] 496.5 130.58 -508.5 facing 500.5 131.0 -524.0
 execute if score #intro_timer mandela_state matches 2 as @a[tag=in_cutscene] run spectate @e[tag=intro_cam,limit=1] @s
-execute if score #intro_timer mandela_state matches 2 at @a run playsound mandela:sfx.finale_fanfare master @a ~ ~ ~ 100 1 1
-execute if score #intro_timer mandela_state matches 2 at @a run playsound minecraft:block.beacon.activate master @a ~ ~ ~ 0.85 1.15
+execute if score #intro_timer mandela_state matches 2 as @a at @s run playsound mandela:sfx.finale_fanfare master @s ~ ~ ~ 100 1 1
+execute if score #intro_timer mandela_state matches 2 as @a at @s run playsound minecraft:block.beacon.activate master @s ~ ~ ~ 0.85 1.15
 execute if score #intro_timer mandela_state matches 2 run title @a times 8 34 8
 execute if score #intro_timer mandela_state matches 2 run title @a title ["",{"text":"✦ ","color":"#FFD700"},{"text":"X1miyaStudio","color":"#00FF88","bold":true},{"text":" ✦","color":"#FFD700"}]
 execute if score #intro_timer mandela_state matches 2 if score #lang mandela_state matches 0 run title @a subtitle {"text":"Представляет","color":"#C084FC"}
@@ -37,7 +37,7 @@ execute if score #intro_timer mandela_state matches 68 as @e[tag=intro_cam,limit
 
 # Tick 105: Reality-Shift Glitch! Crimson Anomaly Beacon flashes right behind Hero
 execute if score #intro_timer mandela_state matches 105 run effect give @a[tag=in_cutscene] minecraft:darkness 2 0 true
-execute if score #intro_timer mandela_state matches 105 at @a run playsound mandela:sfx.reality_shift master @a ~ ~ ~ 100 1 1
+execute if score #intro_timer mandela_state matches 105 as @a at @s run playsound mandela:sfx.reality_shift master @s ~ ~ ~ 100 1 1
 execute if score #intro_timer mandela_state matches 105 run particle minecraft:reverse_portal 500.5 130.6 -511.5 1.4 1.0 1.4 0.12 65 force
 execute if score #intro_timer mandela_state matches 105 run summon minecraft:item_display 500.5 131.15 -509.4 {Tags:["intro_prop","intro_glitch"],view_range:64.0f,brightness:{block:15,sky:15},item:{id:"minecraft:paper",count:1,components:{"minecraft:item_model":"mandela:anomaly_beacon"}},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[0.95f,0.95f,0.95f],translation:[0.0f,0.0f,0.0f]}}
 execute if score #intro_timer mandela_state matches 105 as @e[type=minecraft:mannequin,tag=intro_hero,limit=1] run data merge entity @s {pose:"crouching"}
@@ -55,7 +55,7 @@ execute if score #intro_timer mandela_state matches 145 run kill @e[tag=intro_gl
 execute if score #intro_timer mandela_state matches 145 run effect clear @a minecraft:darkness
 execute if score #intro_timer mandela_state matches 145 as @e[type=minecraft:mannequin,tag=intro_hero,limit=1] run data merge entity @s {pose:"standing"}
 execute if score #intro_timer mandela_state matches 145 as @e[type=minecraft:mannequin,tag=intro_hero,limit=1] at @s run tp @s ~ ~ ~ 180 0
-execute if score #intro_timer mandela_state matches 145 at @a run playsound mandela:sfx.reveal_aha master @a ~ ~ ~ 100 1 1
+execute if score #intro_timer mandela_state matches 145 as @a at @s run playsound mandela:sfx.reveal_aha master @s ~ ~ ~ 100 1 1
 
 # --- ACT 3 (Ticks 155..216): Smooth Glide STRAIGHT INTO Hero's Own Eyes (500.5 130.62 -511.5) ---
 execute if score #intro_timer mandela_state matches 155 run data merge entity @e[tag=intro_cam,limit=1] {teleport_duration:54}

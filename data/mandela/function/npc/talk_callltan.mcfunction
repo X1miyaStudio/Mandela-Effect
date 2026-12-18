@@ -8,7 +8,7 @@ execute if score #npc_ctx mandela_state matches 0 if score #dlg_callltan mandela
 execute if score #npc_ctx mandela_state matches 1 if score #dlg_callltan mandela_state matches 4.. run scoreboard players set #dlg_callltan mandela_state 1
 
 particle minecraft:happy_villager ~ ~2.1 ~ 0.25 0.18 0.25 0.01 8 force
-execute at @a run playsound minecraft:block.note_block.chime master @a ~ ~ ~ 0.8 0.90
+execute as @a at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 0.8 0.90
 
 # --- START LOBBY DIALOGUES (#npc_ctx = 0) ---
 execute if score #npc_ctx mandela_state matches 0 if score #dlg_callltan mandela_state matches 1 if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#00FF88","bold":true},{"text":"[◆ CAlllTAN] ","color":"#00FF88","bold":true},{"text":"Здарова! Я CAlllTAN — строил локации и гонял тесты карты, чтобы ни один блок не выпадал и каждая аномалия работала чётко. ","color":"#F4F4F5"},{"text":"[1/4 · ПКМ → далее]","color":"#71717A"}]

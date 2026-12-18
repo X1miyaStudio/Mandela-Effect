@@ -7,7 +7,7 @@ execute if score #lang mandela_state matches 1 run bossbar set mandela:progress 
 
 advancement grant @a only mandela:bilingual
 function mandela:lobby/refresh_hub_displays
-execute at @a run playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 1 1.2
+execute as @a at @s run playsound minecraft:block.amethyst_block.chime master @s ~ ~ ~ 1 1.2
 
 execute if score #lang mandela_state matches 0 run tellraw @a ["",{"text":"┃ ","color":"#38BDF8","bold":true},{"text":"[✦ ЯЗЫК] ","color":"#38BDF8","bold":true},{"text":"Язык переключён на ","color":"#E4E4E7"},{"text":"Русский (RU)","color":"#FFD700","bold":true}]
 execute if score #lang mandela_state matches 1 run tellraw @a ["",{"text":"┃ ","color":"#38BDF8","bold":true},{"text":"[✦ LANGUAGE] ","color":"#38BDF8","bold":true},{"text":"Language switched to ","color":"#E4E4E7"},{"text":"English (EN)","color":"#FFD700","bold":true}]

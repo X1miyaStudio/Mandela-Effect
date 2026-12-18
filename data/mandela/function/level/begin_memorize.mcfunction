@@ -38,7 +38,7 @@ execute if score #active_level mandela_state matches 11 positioned 496.5 129.0 -
 execute if score #active_level mandela_state matches 12 positioned 530.5 129.0 -363.5 run function mandela:level/spawn_ready_terminal
 
 function mandela:level/update_actionbar
-execute at @a run playsound minecraft:block.beacon.activate master @a ~ ~ ~ 0.8 1.2
+execute as @a at @s run playsound minecraft:block.beacon.activate master @s ~ ~ ~ 0.8 1.2
 title @a times 5 35 10
 
 execute if score #lang mandela_state matches 0 run title @a title ["",{"text":"✦ ","color":"#38BDF8"},{"text":"ЗАПОМИНАЙТЕ","color":"#38BDF8","bold":true},{"text":" ✦","color":"#38BDF8"}]

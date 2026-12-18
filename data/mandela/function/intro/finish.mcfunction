@@ -20,4 +20,4 @@ spawnpoint @a 500 129 -512 180 0
 
 advancement grant @a only mandela:entered_lobby
 function mandela:lobby/refresh_hub_displays
-execute at @a run playsound minecraft:block.amethyst_block.resonate master @a ~ ~ ~ 1.0 1.0
+execute as @a at @s run playsound minecraft:block.amethyst_block.resonate master @s ~ ~ ~ 1.0 1.0
