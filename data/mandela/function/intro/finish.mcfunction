@@ -12,11 +12,11 @@ schedule function mandela:admin/dispose_mannequins 4t replace
 
 kill @e[tag=intro_prop]
 
-execute as @a run spectate
-gamemode adventure @a[gamemode=spectator]
+execute as @a[team=!X1miyaStudio] run spectate
+gamemode adventure @a[team=!X1miyaStudio,gamemode=spectator]
 effect clear @a minecraft:darkness
-tp @a 500.5 129.0 -511.5 180 0
-spawnpoint @a 500 129 -512 180 0
+tp @a[team=!X1miyaStudio] 500.5 129.0 -511.5 180 0
+spawnpoint @a[team=!X1miyaStudio] 500 129 -512 180 0
 
 advancement grant @a only mandela:entered_lobby
 function mandela:lobby/refresh_hub_displays

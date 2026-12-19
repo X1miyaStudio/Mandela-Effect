@@ -13,7 +13,12 @@ execute as @a unless score @s mandela_join matches 1 run clear @s
 execute as @a unless score @s mandela_join matches 1 run effect clear @s
 execute as @a unless score @s mandela_join matches 1 run xp set @s 0 levels
 execute as @a unless score @s mandela_join matches 1 run spawnpoint @s 500 129 -512 180 0
-execute as @a unless score @s mandela_join matches 1 run tp @s 500.5 129.0 -511.5 180 0
+execute as @a unless score @s mandela_join matches 1 if score #phase mandela_state matches 1..4 run function mandela:level/tp_self_to_active_room
+execute as @a unless score @s mandela_join matches 1 unless score #phase mandela_state matches 1..4 run tp @s 500.5 129.0 -511.5 180 0
+execute as @a unless score @s mandela_join matches 1 if score #intro_timer mandela_state matches 1.. run tag @s[team=!X1miyaStudio] add in_cutscene
+execute as @a unless score @s mandela_join matches 1 if score #intro_timer mandela_state matches 1.. run gamemode spectator @s[team=!X1miyaStudio]
+execute as @a unless score @s mandela_join matches 1 if score #finale_timer mandela_state matches 1.. run tag @s[team=!X1miyaStudio] add in_cutscene
+execute as @a unless score @s mandela_join matches 1 if score #finale_timer mandela_state matches 1.. run gamemode spectator @s[team=!X1miyaStudio]
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:root
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:entered_lobby
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set @s mandela_join 1
@@ -73,5 +78,6 @@ execute if entity @a[x=650,y=166,z=-520,distance=..22] if score #garden_fx_t man
 execute if entity @a[x=650,y=166,z=-520,distance=..22] if score #garden_fx_t mandela_state matches 3 run particle minecraft:cherry_leaves 628.0 174.5 -520.0 3 2 8 0.02 6 force
 execute if entity @a[x=650,y=166,z=-520,distance=..22] if score #garden_fx_t mandela_state matches 4 run particle minecraft:cherry_leaves 672.0 174.5 -520.0 3 2 8 0.02 6 force
 
-# Void safety net -> return to Start Lobby if below Y=100
-execute as @a[y=-64,dy=164,gamemode=!spectator,gamemode=!creative,team=!X1miyaStudio] run function mandela:lobby/back_to_start
+# Void safety net -> return only the fallen player to the active room (or Start Lobby if idle)
+execute as @a[y=-64,dy=164,gamemode=!spectator,gamemode=!creative,team=!X1miyaStudio] if score #phase mandela_state matches 1..4 run function mandela:level/tp_self_to_active_room
+execute as @a[y=-64,dy=164,gamemode=!spectator,gamemode=!creative,team=!X1miyaStudio] unless score #phase mandela_state matches 1..4 run tp @s 500.5 129.0 -511.5 180 0

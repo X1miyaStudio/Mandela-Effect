@@ -11,7 +11,7 @@ tag @e[type=minecraft:mannequin,tag=intro_hero] remove intro_hero
 schedule function mandela:admin/dispose_mannequins 4t replace
 kill @e[tag=intro_prop]
 
-tag @a add in_cutscene
+tag @a[team=!X1miyaStudio] add in_cutscene
 function mandela:intro/spawn_hero
 
 # Interactive skip prompt (1.21.5+ click_event / hover_event)

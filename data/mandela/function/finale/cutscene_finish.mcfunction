@@ -13,10 +13,10 @@ schedule function mandela:admin/dispose_mannequins 4t replace
 
 kill @e[tag=finale_prop]
 
-execute as @a run spectate
-gamemode adventure @a[gamemode=spectator]
+execute as @a[team=!X1miyaStudio] run spectate
+gamemode adventure @a[team=!X1miyaStudio,gamemode=spectator]
 effect clear @a minecraft:darkness
-tp @a 650.5 166.0 -511.5 180 0
+tp @a[team=!X1miyaStudio] 650.5 166.0 -511.5 180 0
 
 function mandela:lobby/refresh_hub_displays
 execute as @a at @s run playsound minecraft:entity.firework_rocket.twinkle master @s ~ ~ ~ 0.8 1.0

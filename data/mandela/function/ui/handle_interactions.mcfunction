@@ -9,11 +9,9 @@ scoreboard players set #npc_talked mandela_state 0
 execute if score #btn_cd mandela_state matches 0 run scoreboard players set #ui_cd_was0 mandela_state 1
 
 # Start Lobby buttons
-execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] run scoreboard players set #btn_cd mandela_state 15
-execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 15 if entity @s[nbt={interaction:{}}] run function mandela:intro/start
+execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] run function mandela:intro/start
 execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if entity @s[nbt={interaction:{}}] run scoreboard players set #intro_played mandela_state 1
-execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] run scoreboard players set #btn_cd mandela_state 15
-execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 15 if entity @s[nbt={attack:{}}] run function mandela:intro/start
+execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if score #btn_cd mandela_state matches 0 if entity @s[nbt={attack:{}}] run function mandela:intro/start
 execute as @e[type=minecraft:interaction,tag=ui_btn_intro] if entity @s[nbt={attack:{}}] run scoreboard players set #intro_played mandela_state 1
 
 execute as @e[type=minecraft:interaction,tag=ui_btn_rules] if score #btn_cd mandela_state matches 0 if entity @s[nbt={interaction:{}}] run function mandela:ui/rules
