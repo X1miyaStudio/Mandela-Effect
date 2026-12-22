@@ -22,14 +22,18 @@ execute as @a unless score @s mandela_join matches 1 if score #finale_timer mand
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:root
 execute as @a unless score @s mandela_join matches 1 run advancement grant @s only mandela:entered_lobby
 execute as @a unless score @s mandela_join matches 1 run scoreboard players set @s mandela_join 1
-execute if score #new_join_flag mandela_state matches 1 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 unless score #intro_timer mandela_state matches 1.. unless score #intro_delay mandela_state matches 1.. run scoreboard players set #intro_delay mandela_state 25
+execute if score #new_join_flag mandela_state matches 1 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 unless score #intro_timer mandela_state matches 1.. unless score #intro_delay mandela_state matches 1.. run scoreboard players set #intro_delay mandela_state 20
 scoreboard players set #new_join_flag mandela_state 0
 
-# Delayed first-join opening cutscene trigger (plays ONCE per world, 1.25s after join so chunks & RP finish loading)
+# Delayed first-join opening cutscene trigger:
+# 1) 1s grace period after join (#intro_delay counts 20 -> 0) so initial spawn tp settles.
+# 2) Then WAIT until a player actually moves or rotates camera (proving Loading terrain / shaders cleared!)
+#    before firing intro/start so nobody ever misses the animation behind a loading screen.
 execute if score #intro_delay mandela_state matches 1.. run scoreboard players remove #intro_delay mandela_state 1
-execute if score #intro_delay mandela_state matches 0 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 if entity @a run function mandela:intro/start
-execute if score #intro_delay mandela_state matches 0 run scoreboard players set #intro_played mandela_state 1
-execute if score #intro_delay mandela_state matches 0 run scoreboard players set #intro_delay mandela_state -1
+execute if score #intro_delay mandela_state matches 0 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 unless score #intro_timer mandela_state matches 1.. positioned 500.5 129.0 -511.5 if entity @a[team=!X1miyaStudio,distance=0.15..12] run function mandela:intro/start
+execute if score #intro_delay mandela_state matches 0 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 unless score #intro_timer mandela_state matches 1.. if entity @a[team=!X1miyaStudio,y_rotation=-177..177] run function mandela:intro/start
+execute if score #intro_delay mandela_state matches 0 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 unless score #intro_timer mandela_state matches 1.. if entity @a[team=!X1miyaStudio,x_rotation=2..] run function mandela:intro/start
+execute if score #intro_delay mandela_state matches 0 unless score #intro_played mandela_state matches 1 if score #phase mandela_state matches 0 unless score #intro_timer mandela_state matches 1.. if entity @a[team=!X1miyaStudio,x_rotation=..-2] run function mandela:intro/start
 
 # Cooldown & Run stopwatch
 execute if score #btn_cd mandela_state matches 1.. run scoreboard players remove #btn_cd mandela_state 1

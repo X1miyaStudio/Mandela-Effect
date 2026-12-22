@@ -3,6 +3,8 @@
 # ==============================================================================
 scoreboard players set #btn_cd mandela_state 15
 scoreboard players set #intro_timer mandela_state 1
+scoreboard players set #intro_played mandela_state 1
+scoreboard players set #intro_delay mandela_state -1
 
 # Safely dispose any leftover intro mannequin underground (4t delayed kill -> ZERO death animation!)
 execute as @e[type=minecraft:mannequin,tag=intro_hero] run tp @s 500.5 -200.0 -511.5
