@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:FFD700&height=180&section=header&text=Mandela%20Effect%20V2.0&fontSize=38&fontColor=ffffff&fontAlignY=40" width="100%" alt="Mandela Effect V2.0" />
+<img src="MEDIA/cover_en.png" width="100%" alt="Mandela Effect V2.0 — X1miyaStudio" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-English-00FF88?style=flat-square&logo=googletranslate&logoColor=white" alt="English" />
@@ -48,9 +48,32 @@
 
 ---
 
+### 🖼️ In-Game Gallery
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_memory_center.jpg" alt="Start Lobby — Memory Center" width="100%" /><br/><sub>Start Lobby — Memory Center</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_levels_hub.jpg" alt="Gallery of Memories (Acts I–III Hub)" width="100%" /><br/><sub>Gallery of Memories (Acts I–III Hub)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_cryo_lab.jpg" alt="Room 06 — Cryo-Stasis Lab" width="100%" /><br/><sub>Room 06 — Cryo-Stasis Lab</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/04_exit_08.jpg" alt="Room 09 — White Passage #08 (The Exit 8 homage)" width="100%" /><br/><sub>Room 09 — White Passage #08 (The Exit 8 homage)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/05_mirror_chamber.jpg" alt="Room 10 — The Mirror Chamber" width="100%" /><br/><sub>Room 10 — The Mirror Chamber</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/06_abyssal_station.jpg" alt="Room 05 — Abyssal Observatory" width="100%" /><br/><sub>Room 05 — Abyssal Observatory</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/07_mandela_core.jpg" alt="Room 12 — The Mandela Core" width="100%" /><br/><sub>Room 12 — The Mandela Core</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/08_celestial_pantheon.jpg" alt="Grand Finale — Hall of True Memory" width="100%" /><br/><sub>Grand Finale — Hall of True Memory</sub></td>
+  </tr>
+</table>
+
+---
+
 ### 🚀 Installation & Commands
 
-1. Extract the world folder (`Mandela Effect V2.0`) into `.minecraft/saves/` — the bundled `resources.zip` inside loads the V2.0 Resource Pack automatically (for multiplayer servers, distribute `Mandela Effect V2.0 [RP].zip` to players or set `resource-pack=` in `server.properties`).
+1. Download **`Mandela-Effect-V2.0-MC1.21.11.zip`** from [Releases](https://github.com/X1miya/Mandela-Effect/releases/latest) and extract the folder (`Mandela Effect V2.0`) into `.minecraft/saves/` — the bundled `resources.zip` inside loads the V2.0 Resource Pack automatically (for multiplayer servers, distribute **`Mandela-Effect-V2.0-[RP].zip`** or set `resource-pack=` in `server.properties`).
 2. Launch **Minecraft Java 1.21.11** (no OptiFine needed) and open the world — the datapack initializes a clean run, 3D RP consoles, and 4-layer zero-drop protection automatically.
 3. Useful commands:
    * `/trigger lobby` — return to the Memory Center (Start Lobby)

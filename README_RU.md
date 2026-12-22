@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:FFD700&height=180&section=header&text=%D0%AD%D1%84%D1%84%D0%B5%D0%BA%D1%82%20%D0%9C%D0%B0%D0%BD%D0%B4%D0%B5%D0%BB%D1%8B%20V2.0&fontSize=38&fontColor=ffffff&fontAlignY=40" width="100%" alt="Эффект Манделы V2.0" />
+<img src="MEDIA/cover_ru.png" width="100%" alt="Эффект Манделы V2.0 — X1miyaStudio" />
 
 <p align="center">
   <a href="README.md">
@@ -48,9 +48,32 @@
 
 ---
 
+### 🖼️ Галерея скриншотов
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_memory_center.jpg" alt="Стартовое лобби — Центр Памяти" width="100%" /><br/><sub>Стартовое лобби — Центр Памяти</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_levels_hub.jpg" alt="Галерея Воспоминаний (хаб Актов I–III)" width="100%" /><br/><sub>Галерея Воспоминаний (хаб Актов I–III)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_cryo_lab.jpg" alt="Комната 06 — Крио-Лаборатория" width="100%" /><br/><sub>Комната 06 — Крио-Лаборатория</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/04_exit_08.jpg" alt="Комната 09 — Белый Переход №08 (The Exit 8)" width="100%" /><br/><sub>Комната 09 — Белый Переход №08 (The Exit 8)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/05_mirror_chamber.jpg" alt="Комната 10 — Зеркальная Комната" width="100%" /><br/><sub>Комната 10 — Зеркальная Комната</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/06_abyssal_station.jpg" alt="Комната 05 — Глубоководная Станция" width="100%" /><br/><sub>Комната 05 — Глубоководная Станция</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/07_mandela_core.jpg" alt="Комната 12 — Ядро Эффекта Манделы" width="100%" /><br/><sub>Комната 12 — Ядро Эффекта Манделы</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/08_celestial_pantheon.jpg" alt="Финал — Зал Истинной Памяти" width="100%" /><br/><sub>Финал — Зал Истинной Памяти</sub></td>
+  </tr>
+</table>
+
+---
+
 ### 🚀 Установка и команды
 
-1. Распакуйте папку мира (`Mandela Effect V2.0`) в `.minecraft/saves/` — встроенный внутри `resources.zip` подключит ресурспак V2.0 автоматически (для серверов передайте игрокам `Mandela Effect V2.0 [RP].zip` или укажите его в `server.properties`).
+1. Скачайте **`Mandela-Effect-V2.0-MC1.21.11.zip`** из [Releases](https://github.com/X1miya/Mandela-Effect/releases/latest) и распакуйте папку (`Mandela Effect V2.0`) в `.minecraft/saves/` — встроенный внутри `resources.zip` подключит ресурспак V2.0 автоматически (для серверов передайте игрокам **`Mandela-Effect-V2.0-[RP].zip`** или укажите его в `server.properties`).
 2. Запустите **Minecraft Java 1.21.11** (OptiFine не требуется) и откройте мир — датапак автоматически настроит чистый старт, 3D-терминалы и 4-уровневую защиту от выпадения блоков.
 3. Полезные команды:
    * `/trigger lobby` — вернуться в Центр Памяти (Стартовое лобби)
