@@ -73,7 +73,7 @@
 
 ### 🚀 Installation & Commands
 
-1. Download **`Mandela-Effect-V2.0-MC1.21.11.zip`** from [Releases](https://github.com/X1miya/Mandela-Effect/releases/latest) and extract the folder (`Mandela Effect V2.0`) into `.minecraft/saves/` — the bundled `resources.zip` inside loads the V2.0 Resource Pack automatically (for multiplayer servers, distribute **`Mandela-Effect-V2.0-[RP].zip`** or set `resource-pack=` in `server.properties`).
+1. Download **`Mandela-Effect-V2.0-MC1.21.11.zip`** from [Releases](https://github.com/X1miya/Mandela-Effect/releases/latest) and extract the folder (`Mandela Effect V2.0`) into `.minecraft/saves/` — the bundled `resources.zip` inside loads the V2.0 Resource Pack automatically (for multiplayer servers, distribute **`Mandela-Effect-V2.0-RP.zip`** or set `resource-pack=` in `server.properties`).
 2. Launch **Minecraft Java 1.21.11** (no OptiFine needed) and open the world — the datapack initializes a clean run, 3D RP consoles, and 4-layer zero-drop protection automatically.
 3. Useful commands:
    * `/trigger lobby` — return to the Memory Center (Start Lobby)

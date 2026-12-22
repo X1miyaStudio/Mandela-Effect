@@ -73,7 +73,7 @@
 
 ### 🚀 Установка и команды
 
-1. Скачайте **`Mandela-Effect-V2.0-MC1.21.11.zip`** из [Releases](https://github.com/X1miya/Mandela-Effect/releases/latest) и распакуйте папку (`Mandela Effect V2.0`) в `.minecraft/saves/` — встроенный внутри `resources.zip` подключит ресурспак V2.0 автоматически (для серверов передайте игрокам **`Mandela-Effect-V2.0-[RP].zip`** или укажите его в `server.properties`).
+1. Скачайте **`Mandela-Effect-V2.0-MC1.21.11.zip`** из [Releases](https://github.com/X1miya/Mandela-Effect/releases/latest) и распакуйте папку (`Mandela Effect V2.0`) в `.minecraft/saves/` — встроенный внутри `resources.zip` подключит ресурспак V2.0 автоматически (для серверов передайте игрокам **`Mandela-Effect-V2.0-RP.zip`** или укажите его в `server.properties`).
 2. Запустите **Minecraft Java 1.21.11** (OptiFine не требуется) и откройте мир — датапак автоматически настроит чистый старт, 3D-терминалы и 4-уровневую защиту от выпадения блоков.
 3. Полезные команды:
    * `/trigger lobby` — вернуться в Центр Памяти (Стартовое лобби)
